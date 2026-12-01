@@ -1,0 +1,157 @@
+13 files, 7300 notes, 6365 extended past key release by more than 50 ms
+/Users/ilya/Documents/Samsung_project/data/amt-benchmark/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+trainable parameters 12.86M / 12.86M on mps, output pitches 88 without pedal
+loading the annotation file...
+n: 11  totalDuration:  549.1469387755102  elapsed: 0.0019960403442382812
+creating index for notes in all pieces...
+elapsed: 0.010252952575683594
+loading the annotation file...
+n: 2  totalDuration:  276.61401360544215  elapsed: 0.0008387565612792969
+creating index for notes in all pieces...
+elapsed: 0.000186920166015625
+/Users/ilya/Documents/Samsung_project/data/amt-benchmark/venv/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1552: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In a future release, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 1 step 1/93 loss 0.7
+  epoch 1 step 20/93 loss 1456.8
+  epoch 1 step 40/93 loss 1611.5
+  epoch 1 step 60/93 loss 67.5
+  epoch 1 step 80/93 loss 312.6
+  epoch 1 step 93/93 loss 1360.5
+/Users/ilya/Documents/Samsung_project/data/amt-benchmark/venv/lib/python3.12/site-packages/torch/utils/checkpoint.py:242: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+epoch 01  train loss 1547.4  val loss 786.0  train onset F1 0.782  val onset F1 0.888  val sounding F1 0.810  val key-release F1 0.198  268s
+  epoch 2 step 1/92 loss 479.0
+  epoch 2 step 20/92 loss 843.0
+  epoch 2 step 40/92 loss 1134.0
+  epoch 2 step 60/92 loss 493.4
+  epoch 2 step 80/92 loss 6279.3
+  epoch 2 step 92/92 loss 420.9
+epoch 02  train loss 1070.8  val loss 640.7  train onset F1 0.821  val onset F1 0.910  val sounding F1 0.867  val key-release F1 0.194  268s
+  epoch 3 step 1/94 loss 162.0
+  epoch 3 step 20/94 loss 0.0
+  epoch 3 step 40/94 loss 252.6
+  epoch 3 step 60/94 loss 2698.5
+  epoch 3 step 80/94 loss 1213.1
+  epoch 3 step 94/94 loss 27.3
+epoch 03  train loss 805.0  val loss 586.0  train onset F1 0.849  val onset F1 0.921  val sounding F1 0.887  val key-release F1 0.199  288s
+  epoch 4 step 1/90 loss 1122.4
+  epoch 4 step 20/90 loss 735.0
+  epoch 4 step 40/90 loss 1335.5
+  epoch 4 step 60/90 loss 1030.5
+  epoch 4 step 80/90 loss 172.4
+  epoch 4 step 90/90 loss 0.0
+epoch 04  train loss 736.3  val loss 580.3  train onset F1 0.859  val onset F1 0.926  val sounding F1 0.893  val key-release F1 0.200  286s
+  epoch 5 step 1/89 loss 1092.1
+  epoch 5 step 20/89 loss 1595.6
+  epoch 5 step 40/89 loss 1155.7
+  epoch 5 step 60/89 loss 307.0
+  epoch 5 step 80/89 loss 62.7
+  epoch 5 step 89/89 loss 276.7
+epoch 05  train loss 750.3  val loss 556.7  train onset F1 0.871  val onset F1 0.933  val sounding F1 0.901  val key-release F1 0.200  272s
+  epoch 6 step 1/94 loss 266.9
+  epoch 6 step 20/94 loss 3952.8
+  epoch 6 step 40/94 loss 312.9
+  epoch 6 step 60/94 loss 979.8
+  epoch 6 step 80/94 loss 841.6
+  epoch 6 step 94/94 loss 302.7
+epoch 06  train loss 641.3  val loss 534.6  train onset F1 0.878  val onset F1 0.934  val sounding F1 0.904  val key-release F1 0.201  284s
+  epoch 7 step 1/92 loss 391.7
+  epoch 7 step 20/92 loss 771.6
+  epoch 7 step 40/92 loss 330.4
+  epoch 7 step 60/92 loss 1065.3
+  epoch 7 step 80/92 loss 290.8
+  epoch 7 step 92/92 loss 445.9
+epoch 07  train loss 590.1  val loss 534.6  train onset F1 0.884  val onset F1 0.941  val sounding F1 0.913  val key-release F1 0.201  283s
+  epoch 8 step 1/91 loss 131.7
+  epoch 8 step 20/91 loss 599.4
+  epoch 8 step 40/91 loss 59.0
+  epoch 8 step 60/91 loss 670.3
+  epoch 8 step 80/91 loss 963.4
+  epoch 8 step 91/91 loss 700.9
+epoch 08  train loss 595.1  val loss 547.5  train onset F1 0.889  val onset F1 0.944  val sounding F1 0.918  val key-release F1 0.204  282s
+  epoch 9 step 1/88 loss 570.7
+  epoch 9 step 20/88 loss 46.0
+  epoch 9 step 40/88 loss 805.4
+  epoch 9 step 60/88 loss 282.0
+  epoch 9 step 80/88 loss 2761.9
+  epoch 9 step 88/88 loss 132.0
+epoch 09  train loss 580.4  val loss 582.2  train onset F1 0.891  val onset F1 0.943  val sounding F1 0.915  val key-release F1 0.201  275s
+  epoch 10 step 1/95 loss 2576.7
+  epoch 10 step 20/95 loss 263.5
+  epoch 10 step 40/95 loss 1022.6
+  epoch 10 step 60/95 loss 1402.4
+  epoch 10 step 80/95 loss 1942.8
+  epoch 10 step 95/95 loss 1282.4
+epoch 10  train loss 537.5  val loss 548.9  train onset F1 0.895  val onset F1 0.946  val sounding F1 0.920  val key-release F1 0.203  290s
+  epoch 11 step 1/91 loss 21.8
+  epoch 11 step 20/91 loss 25.9
+  epoch 11 step 40/91 loss 949.7
+  epoch 11 step 60/91 loss 0.0
+  epoch 11 step 80/91 loss 72.3
+  epoch 11 step 91/91 loss 1110.7
+epoch 11  train loss 574.7  val loss 542.1  train onset F1 0.901  val onset F1 0.949  val sounding F1 0.925  val key-release F1 0.204  286s
+  epoch 12 step 1/86 loss 693.0
+  epoch 12 step 20/86 loss 312.3
+  epoch 12 step 40/86 loss 0.0
+  epoch 12 step 60/86 loss 953.7
+  epoch 12 step 80/86 loss 61.3
+  epoch 12 step 86/86 loss 1988.8
+epoch 12  train loss 566.8  val loss 580.0  train onset F1 0.904  val onset F1 0.952  val sounding F1 0.930  val key-release F1 0.205  279s
+  epoch 13 step 1/95 loss 0.0
+  epoch 13 step 20/95 loss 741.3
+  epoch 13 step 40/95 loss 166.0
+  epoch 13 step 60/95 loss 289.4
+  epoch 13 step 80/95 loss 498.2
+  epoch 13 step 95/95 loss 52.7
+epoch 13  train loss 510.4  val loss 566.0  train onset F1 0.907  val onset F1 0.949  val sounding F1 0.925  val key-release F1 0.205  294s
+  epoch 14 step 1/90 loss 755.6
+  epoch 14 step 20/90 loss 259.6
+  epoch 14 step 40/90 loss 506.6
+  epoch 14 step 60/90 loss 122.4
+  epoch 14 step 80/90 loss 669.1
+  epoch 14 step 90/90 loss 15.4
+epoch 14  train loss 506.0  val loss 568.6  train onset F1 0.911  val onset F1 0.949  val sounding F1 0.926  val key-release F1 0.205  283s
+  epoch 15 step 1/89 loss 887.7
+  epoch 15 step 20/89 loss 524.2
+  epoch 15 step 40/89 loss 257.9
+  epoch 15 step 60/89 loss 34.2
+  epoch 15 step 80/89 loss 80.3
+  epoch 15 step 89/89 loss 274.2
+epoch 15  train loss 495.9  val loss 568.2  train onset F1 0.914  val onset F1 0.950  val sounding F1 0.928  val key-release F1 0.206  283s
+  epoch 16 step 1/91 loss 1094.4
+  epoch 16 step 20/91 loss 325.2
+  epoch 16 step 40/91 loss 953.7
+  epoch 16 step 60/91 loss 1175.2
+  epoch 16 step 80/91 loss 533.2
+  epoch 16 step 91/91 loss 1257.3
+epoch 16  train loss 495.8  val loss 534.5  train onset F1 0.917  val onset F1 0.955  val sounding F1 0.934  val key-release F1 0.206  286s
+  epoch 17 step 1/92 loss 1162.8
+  epoch 17 step 20/92 loss 57.7
+  epoch 17 step 40/92 loss 255.7
+  epoch 17 step 60/92 loss 146.0
+  epoch 17 step 80/92 loss 522.3
+  epoch 17 step 92/92 loss 1223.6
+epoch 17  train loss 452.1  val loss 629.7  train onset F1 0.916  val onset F1 0.950  val sounding F1 0.927  val key-release F1 0.205  286s
+  epoch 18 step 1/90 loss 1020.2
+  epoch 18 step 20/90 loss 1714.1
+  epoch 18 step 40/90 loss 281.4
+  epoch 18 step 60/90 loss 942.3
+  epoch 18 step 80/90 loss 201.4
+  epoch 18 step 90/90 loss 167.7
+epoch 18  train loss 457.9  val loss 600.9  train onset F1 0.921  val onset F1 0.950  val sounding F1 0.928  val key-release F1 0.206  282s
+  epoch 19 step 1/87 loss 140.5
+  epoch 19 step 20/87 loss 167.6
+  epoch 19 step 40/87 loss 35.0
+  epoch 19 step 60/87 loss 129.0
+  epoch 19 step 80/87 loss 641.7
+  epoch 19 step 87/87 loss 808.3
+epoch 19  train loss 493.7  val loss 569.8  train onset F1 0.925  val onset F1 0.953  val sounding F1 0.931  val key-release F1 0.205  355s
+  epoch 20 step 1/90 loss 438.0
+  epoch 20 step 20/90 loss 1272.5
+  epoch 20 step 40/90 loss 150.0
+  epoch 20 step 60/90 loss 46.8
+  epoch 20 step 80/90 loss 463.7
+  epoch 20 step 90/90 loss 751.1
+epoch 20  train loss 453.7  val loss 586.1  train onset F1 0.926  val onset F1 0.949  val sounding F1 0.926  val key-release F1 0.205  367s
+wrote /Users/ilya/Documents/Samsung_project/research/audio-transcription/results/transkun_sounding_001.json

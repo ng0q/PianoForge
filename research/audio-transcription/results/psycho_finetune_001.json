@@ -1,0 +1,2415 @@
+{
+  "benchmark": "psycho_finetune",
+  "weights": {
+    "checkpoint": "/Users/ilya/Documents/Samsung_project/data/amt-benchmark/weights/transkun_v2.pt",
+    "best": "/Users/ilya/Documents/Samsung_project/data/finetune/transkun-field/best.pt",
+    "last": "/Users/ilya/Documents/Samsung_project/data/finetune/transkun-field/last.pt",
+    "best_equals_last": true,
+    "epoch": 20,
+    "reason": "best.pt and last.pt both store epoch 20 and their state_dict tensors are equal. Validation onset F1 peaked on the last epoch, so both files are the same weights."
+  },
+  "reference": "Psycho MIDI take-20261125-182021.mid. Sounding offsets extend note-off with CC64 until the pedal releases. A repeated pitch ends the previous sounding at the new onset.",
+  "checkpoint_source": "/Users/ilya/Documents/Samsung_project/data/amt-benchmark/worker-output/transkun_v2_field_pedal.json",
+  "finetune_worker": "/Users/ilya/Documents/Samsung_project/research/audio-transcription/results/psycho_finetune_best_worker.json",
+  "device": "mps",
+  "captures": [
+    {
+      "label": "iPad",
+      "audio_filename": "01-iPad_psycho.wav",
+      "n_ref_notes": 878,
+      "models": {
+        "checkpoint": {
+          "n_est_notes": 819,
+          "onset": {
+            "precision": 0.8351648351648352,
+            "recall": 0.7790432801822323,
+            "f1": 0.8061284619917501
+          },
+          "sounding_offset": {
+            "precision": 0.652014652014652,
+            "recall": 0.6082004555808656,
+            "f1": 0.629345904537419
+          },
+          "key_release_offset": {
+            "precision": 0.007326007326007326,
+            "recall": 0.00683371298405467,
+            "f1": 0.007071302298173247
+          },
+          "register_polyphony": [
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 4,
+              "recall": 0.5
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "2",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "3\u20134",
+              "matched": 3,
+              "total": 3,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "5\u20136",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "7\u20138",
+              "matched": 12,
+              "total": 13,
+              "recall": 0.9230769230769231
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "9+",
+              "matched": 44,
+              "total": 49,
+              "recall": 0.8979591836734694
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "2",
+              "matched": 6,
+              "total": 14,
+              "recall": 0.42857142857142855
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "3\u20134",
+              "matched": 10,
+              "total": 15,
+              "recall": 0.6666666666666666
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "5\u20136",
+              "matched": 9,
+              "total": 11,
+              "recall": 0.8181818181818182
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "7\u20138",
+              "matched": 38,
+              "total": 67,
+              "recall": 0.5671641791044776
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "9+",
+              "matched": 32,
+              "total": 77,
+              "recall": 0.4155844155844156
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "1",
+              "matched": 0,
+              "total": 1,
+              "recall": 0.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 4,
+              "recall": 0.25
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "3\u20134",
+              "matched": 18,
+              "total": 18,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "5\u20136",
+              "matched": 51,
+              "total": 55,
+              "recall": 0.9272727272727272
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "7\u20138",
+              "matched": 88,
+              "total": 107,
+              "recall": 0.822429906542056
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "9+",
+              "matched": 139,
+              "total": 167,
+              "recall": 0.8323353293413174
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "1",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "3\u20134",
+              "matched": 7,
+              "total": 12,
+              "recall": 0.5833333333333334
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "5\u20136",
+              "matched": 19,
+              "total": 22,
+              "recall": 0.8636363636363636
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "7\u20138",
+              "matched": 59,
+              "total": 72,
+              "recall": 0.8194444444444444
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "9+",
+              "matched": 72,
+              "total": 87,
+              "recall": 0.8275862068965517
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "1",
+              "matched": 9,
+              "total": 9,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "3\u20134",
+              "matched": 10,
+              "total": 10,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "7\u20138",
+              "matched": 20,
+              "total": 20,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "9+",
+              "matched": 22,
+              "total": 24,
+              "recall": 0.9166666666666666
+            },
+            {
+              "register": "A0\u2013B1",
+              "polyphony": "9+",
+              "matched": 1,
+              "total": 4,
+              "recall": 0.25
+            }
+          ],
+          "onset_recall": {
+            "matched": 684,
+            "total": 878,
+            "recall": 0.7790432801822323
+          },
+          "bass_recall": {
+            "matched": 63,
+            "total": 68,
+            "recall": 0.9264705882352942
+          },
+          "bass_dense_recall": {
+            "matched": 43,
+            "total": 48,
+            "recall": 0.8958333333333334
+          },
+          "harmonic_fp": {
+            "n_fp": 135,
+            "harmonics": [
+              {
+                "semitones": -36,
+                "harmonic": 8,
+                "hits": 26,
+                "share": 0.1925925925925926
+              },
+              {
+                "semitones": -34,
+                "harmonic": 7,
+                "hits": 19,
+                "share": 0.14074074074074075
+              },
+              {
+                "semitones": -31,
+                "harmonic": 6,
+                "hits": 37,
+                "share": 0.2740740740740741
+              },
+              {
+                "semitones": -28,
+                "harmonic": 5,
+                "hits": 13,
+                "share": 0.0962962962962963
+              },
+              {
+                "semitones": -24,
+                "harmonic": 4,
+                "hits": 38,
+                "share": 0.2814814814814815
+              },
+              {
+                "semitones": -19,
+                "harmonic": 3,
+                "hits": 63,
+                "share": 0.4666666666666667
+              },
+              {
+                "semitones": -12,
+                "harmonic": 2,
+                "hits": 93,
+                "share": 0.6888888888888889
+              },
+              {
+                "semitones": 12,
+                "harmonic": 2,
+                "hits": 26,
+                "share": 0.1925925925925926
+              },
+              {
+                "semitones": 19,
+                "harmonic": 3,
+                "hits": 16,
+                "share": 0.11851851851851852
+              },
+              {
+                "semitones": 24,
+                "harmonic": 4,
+                "hits": 4,
+                "share": 0.02962962962962963
+              },
+              {
+                "semitones": 28,
+                "harmonic": 5,
+                "hits": 1,
+                "share": 0.007407407407407408
+              },
+              {
+                "semitones": 31,
+                "harmonic": 6,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 34,
+                "harmonic": 7,
+                "hits": 3,
+                "share": 0.022222222222222223
+              },
+              {
+                "semitones": 36,
+                "harmonic": 8,
+                "hits": 4,
+                "share": 0.02962962962962963
+              },
+              {
+                "semitones": 38,
+                "harmonic": 9,
+                "hits": 4,
+                "share": 0.02962962962962963
+              },
+              {
+                "semitones": 40,
+                "harmonic": 10,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 42,
+                "harmonic": 11,
+                "hits": 1,
+                "share": 0.007407407407407408
+              },
+              {
+                "semitones": 43,
+                "harmonic": 12,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 44,
+                "harmonic": 13,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 46,
+                "harmonic": 14,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 47,
+                "harmonic": 15,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 48,
+                "harmonic": 16,
+                "hits": 3,
+                "share": 0.022222222222222223
+              }
+            ]
+          },
+          "harmonic_fp_summary": {
+            "n_fp": 135,
+            "n_harmonic": 131,
+            "share": 0.9703703703703703,
+            "n_octave_above": 26,
+            "octave_above_share": 0.1925925925925926
+          }
+        },
+        "best": {
+          "n_est_notes": 785,
+          "onset": {
+            "precision": 0.9847133757961783,
+            "recall": 0.8804100227790432,
+            "f1": 0.9296452194828623
+          },
+          "sounding_offset": {
+            "precision": 0.015286624203821656,
+            "recall": 0.01366742596810934,
+            "f1": 0.014431749849669271
+          },
+          "key_release_offset": {
+            "precision": 0.686624203821656,
+            "recall": 0.6138952164009112,
+            "f1": 0.6482260974143115
+          },
+          "register_polyphony": [
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 4,
+              "recall": 0.5
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "2",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "3\u20134",
+              "matched": 3,
+              "total": 3,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "5\u20136",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "7\u20138",
+              "matched": 12,
+              "total": 13,
+              "recall": 0.9230769230769231
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "9+",
+              "matched": 47,
+              "total": 49,
+              "recall": 0.9591836734693877
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "2",
+              "matched": 14,
+              "total": 14,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "3\u20134",
+              "matched": 14,
+              "total": 15,
+              "recall": 0.9333333333333333
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "5\u20136",
+              "matched": 11,
+              "total": 11,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "7\u20138",
+              "matched": 63,
+              "total": 67,
+              "recall": 0.9402985074626866
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "9+",
+              "matched": 71,
+              "total": 77,
+              "recall": 0.922077922077922
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "1",
+              "matched": 0,
+              "total": 1,
+              "recall": 0.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "2",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "3\u20134",
+              "matched": 17,
+              "total": 18,
+              "recall": 0.9444444444444444
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "5\u20136",
+              "matched": 49,
+              "total": 55,
+              "recall": 0.8909090909090909
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "7\u20138",
+              "matched": 91,
+              "total": 107,
+              "recall": 0.8504672897196262
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "9+",
+              "matched": 136,
+              "total": 167,
+              "recall": 0.8143712574850299
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "1",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "3\u20134",
+              "matched": 12,
+              "total": 12,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "5\u20136",
+              "matched": 21,
+              "total": 22,
+              "recall": 0.9545454545454546
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "7\u20138",
+              "matched": 61,
+              "total": 72,
+              "recall": 0.8472222222222222
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "9+",
+              "matched": 72,
+              "total": 87,
+              "recall": 0.8275862068965517
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "1",
+              "matched": 9,
+              "total": 9,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "3\u20134",
+              "matched": 10,
+              "total": 10,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "7\u20138",
+              "matched": 19,
+              "total": 20,
+              "recall": 0.95
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "9+",
+              "matched": 22,
+              "total": 24,
+              "recall": 0.9166666666666666
+            },
+            {
+              "register": "A0\u2013B1",
+              "polyphony": "9+",
+              "matched": 1,
+              "total": 4,
+              "recall": 0.25
+            }
+          ],
+          "onset_recall": {
+            "matched": 773,
+            "total": 878,
+            "recall": 0.8804100227790432
+          },
+          "bass_recall": {
+            "matched": 62,
+            "total": 68,
+            "recall": 0.9117647058823529
+          },
+          "bass_dense_recall": {
+            "matched": 42,
+            "total": 48,
+            "recall": 0.875
+          },
+          "harmonic_fp": {
+            "n_fp": 12,
+            "harmonics": [
+              {
+                "semitones": -36,
+                "harmonic": 8,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": -34,
+                "harmonic": 7,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": -31,
+                "harmonic": 6,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": -28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -24,
+                "harmonic": 4,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -19,
+                "harmonic": 3,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -12,
+                "harmonic": 2,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 12,
+                "harmonic": 2,
+                "hits": 4,
+                "share": 0.3333333333333333
+              },
+              {
+                "semitones": 19,
+                "harmonic": 3,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 24,
+                "harmonic": 4,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 31,
+                "harmonic": 6,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 34,
+                "harmonic": 7,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 36,
+                "harmonic": 8,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 38,
+                "harmonic": 9,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 40,
+                "harmonic": 10,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 42,
+                "harmonic": 11,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 43,
+                "harmonic": 12,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 44,
+                "harmonic": 13,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 46,
+                "harmonic": 14,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 47,
+                "harmonic": 15,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 48,
+                "harmonic": 16,
+                "hits": 0,
+                "share": 0.0
+              }
+            ]
+          },
+          "harmonic_fp_summary": {
+            "n_fp": 12,
+            "n_harmonic": 10,
+            "share": 0.8333333333333334,
+            "n_octave_above": 4,
+            "octave_above_share": 0.3333333333333333
+          }
+        },
+        "last": {
+          "n_est_notes": 785,
+          "onset": {
+            "precision": 0.9847133757961783,
+            "recall": 0.8804100227790432,
+            "f1": 0.9296452194828623
+          },
+          "sounding_offset": {
+            "precision": 0.015286624203821656,
+            "recall": 0.01366742596810934,
+            "f1": 0.014431749849669271
+          },
+          "key_release_offset": {
+            "precision": 0.686624203821656,
+            "recall": 0.6138952164009112,
+            "f1": 0.6482260974143115
+          },
+          "register_polyphony": [
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 4,
+              "recall": 0.5
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "2",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "3\u20134",
+              "matched": 3,
+              "total": 3,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "5\u20136",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "7\u20138",
+              "matched": 12,
+              "total": 13,
+              "recall": 0.9230769230769231
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "9+",
+              "matched": 47,
+              "total": 49,
+              "recall": 0.9591836734693877
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "2",
+              "matched": 14,
+              "total": 14,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "3\u20134",
+              "matched": 14,
+              "total": 15,
+              "recall": 0.9333333333333333
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "5\u20136",
+              "matched": 11,
+              "total": 11,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "7\u20138",
+              "matched": 63,
+              "total": 67,
+              "recall": 0.9402985074626866
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "9+",
+              "matched": 71,
+              "total": 77,
+              "recall": 0.922077922077922
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "1",
+              "matched": 0,
+              "total": 1,
+              "recall": 0.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "2",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "3\u20134",
+              "matched": 17,
+              "total": 18,
+              "recall": 0.9444444444444444
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "5\u20136",
+              "matched": 49,
+              "total": 55,
+              "recall": 0.8909090909090909
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "7\u20138",
+              "matched": 91,
+              "total": 107,
+              "recall": 0.8504672897196262
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "9+",
+              "matched": 136,
+              "total": 167,
+              "recall": 0.8143712574850299
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "1",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "3\u20134",
+              "matched": 12,
+              "total": 12,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "5\u20136",
+              "matched": 21,
+              "total": 22,
+              "recall": 0.9545454545454546
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "7\u20138",
+              "matched": 61,
+              "total": 72,
+              "recall": 0.8472222222222222
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "9+",
+              "matched": 72,
+              "total": 87,
+              "recall": 0.8275862068965517
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "1",
+              "matched": 9,
+              "total": 9,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "3\u20134",
+              "matched": 10,
+              "total": 10,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "7\u20138",
+              "matched": 19,
+              "total": 20,
+              "recall": 0.95
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "9+",
+              "matched": 22,
+              "total": 24,
+              "recall": 0.9166666666666666
+            },
+            {
+              "register": "A0\u2013B1",
+              "polyphony": "9+",
+              "matched": 1,
+              "total": 4,
+              "recall": 0.25
+            }
+          ],
+          "onset_recall": {
+            "matched": 773,
+            "total": 878,
+            "recall": 0.8804100227790432
+          },
+          "bass_recall": {
+            "matched": 62,
+            "total": 68,
+            "recall": 0.9117647058823529
+          },
+          "bass_dense_recall": {
+            "matched": 42,
+            "total": 48,
+            "recall": 0.875
+          },
+          "harmonic_fp": {
+            "n_fp": 12,
+            "harmonics": [
+              {
+                "semitones": -36,
+                "harmonic": 8,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": -34,
+                "harmonic": 7,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": -31,
+                "harmonic": 6,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": -28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -24,
+                "harmonic": 4,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -19,
+                "harmonic": 3,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -12,
+                "harmonic": 2,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 12,
+                "harmonic": 2,
+                "hits": 4,
+                "share": 0.3333333333333333
+              },
+              {
+                "semitones": 19,
+                "harmonic": 3,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 24,
+                "harmonic": 4,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 31,
+                "harmonic": 6,
+                "hits": 2,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 34,
+                "harmonic": 7,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 36,
+                "harmonic": 8,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 38,
+                "harmonic": 9,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 40,
+                "harmonic": 10,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 42,
+                "harmonic": 11,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 43,
+                "harmonic": 12,
+                "hits": 1,
+                "share": 0.08333333333333333
+              },
+              {
+                "semitones": 44,
+                "harmonic": 13,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 46,
+                "harmonic": 14,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 47,
+                "harmonic": 15,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 48,
+                "harmonic": 16,
+                "hits": 0,
+                "share": 0.0
+              }
+            ]
+          },
+          "harmonic_fp_summary": {
+            "n_fp": 12,
+            "n_harmonic": 10,
+            "share": 0.8333333333333334,
+            "n_octave_above": 4,
+            "octave_above_share": 0.3333333333333333
+          }
+        }
+      },
+      "onset_offset_misses": {
+        "checkpoint": 344,
+        "finetune": 866,
+        "shared": 342,
+        "only_checkpoint": 2,
+        "only_finetune": 524
+      }
+    },
+    {
+      "label": "iPhone",
+      "audio_filename": "02-Iphone_psycho.wav",
+      "n_ref_notes": 878,
+      "models": {
+        "checkpoint": {
+          "n_est_notes": 1015,
+          "onset": {
+            "precision": 0.8167487684729065,
+            "recall": 0.9441913439635535,
+            "f1": 0.8758584257791866
+          },
+          "sounding_offset": {
+            "precision": 0.7280788177339902,
+            "recall": 0.8416856492027335,
+            "f1": 0.780771262546223
+          },
+          "key_release_offset": {
+            "precision": 0.003940886699507389,
+            "recall": 0.004555808656036446,
+            "f1": 0.004226096143687268
+          },
+          "register_polyphony": [
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "1",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "2",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "3\u20134",
+              "matched": 3,
+              "total": 3,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "5\u20136",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "7\u20138",
+              "matched": 12,
+              "total": 13,
+              "recall": 0.9230769230769231
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "9+",
+              "matched": 47,
+              "total": 49,
+              "recall": 0.9591836734693877
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "2",
+              "matched": 14,
+              "total": 14,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "3\u20134",
+              "matched": 14,
+              "total": 15,
+              "recall": 0.9333333333333333
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "5\u20136",
+              "matched": 11,
+              "total": 11,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "7\u20138",
+              "matched": 59,
+              "total": 67,
+              "recall": 0.8805970149253731
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "9+",
+              "matched": 71,
+              "total": 77,
+              "recall": 0.922077922077922
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "1",
+              "matched": 0,
+              "total": 1,
+              "recall": 0.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "2",
+              "matched": 4,
+              "total": 4,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "3\u20134",
+              "matched": 18,
+              "total": 18,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "5\u20136",
+              "matched": 55,
+              "total": 55,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "7\u20138",
+              "matched": 105,
+              "total": 107,
+              "recall": 0.9813084112149533
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "9+",
+              "matched": 161,
+              "total": 167,
+              "recall": 0.9640718562874252
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "1",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "3\u20134",
+              "matched": 12,
+              "total": 12,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "5\u20136",
+              "matched": 22,
+              "total": 22,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "7\u20138",
+              "matched": 67,
+              "total": 72,
+              "recall": 0.9305555555555556
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "9+",
+              "matched": 81,
+              "total": 87,
+              "recall": 0.9310344827586207
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "1",
+              "matched": 9,
+              "total": 9,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "3\u20134",
+              "matched": 10,
+              "total": 10,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "7\u20138",
+              "matched": 14,
+              "total": 20,
+              "recall": 0.7
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "9+",
+              "matched": 22,
+              "total": 24,
+              "recall": 0.9166666666666666
+            },
+            {
+              "register": "A0\u2013B1",
+              "polyphony": "9+",
+              "matched": 2,
+              "total": 4,
+              "recall": 0.5
+            }
+          ],
+          "onset_recall": {
+            "matched": 829,
+            "total": 878,
+            "recall": 0.9441913439635535
+          },
+          "bass_recall": {
+            "matched": 58,
+            "total": 68,
+            "recall": 0.8529411764705882
+          },
+          "bass_dense_recall": {
+            "matched": 38,
+            "total": 48,
+            "recall": 0.7916666666666666
+          },
+          "harmonic_fp": {
+            "n_fp": 186,
+            "harmonics": [
+              {
+                "semitones": -36,
+                "harmonic": 8,
+                "hits": 1,
+                "share": 0.005376344086021506
+              },
+              {
+                "semitones": -34,
+                "harmonic": 7,
+                "hits": 4,
+                "share": 0.021505376344086023
+              },
+              {
+                "semitones": -31,
+                "harmonic": 6,
+                "hits": 8,
+                "share": 0.043010752688172046
+              },
+              {
+                "semitones": -28,
+                "harmonic": 5,
+                "hits": 4,
+                "share": 0.021505376344086023
+              },
+              {
+                "semitones": -24,
+                "harmonic": 4,
+                "hits": 23,
+                "share": 0.12365591397849462
+              },
+              {
+                "semitones": -19,
+                "harmonic": 3,
+                "hits": 25,
+                "share": 0.13440860215053763
+              },
+              {
+                "semitones": -12,
+                "harmonic": 2,
+                "hits": 25,
+                "share": 0.13440860215053763
+              },
+              {
+                "semitones": 12,
+                "harmonic": 2,
+                "hits": 65,
+                "share": 0.34946236559139787
+              },
+              {
+                "semitones": 19,
+                "harmonic": 3,
+                "hits": 47,
+                "share": 0.25268817204301075
+              },
+              {
+                "semitones": 24,
+                "harmonic": 4,
+                "hits": 50,
+                "share": 0.26881720430107525
+              },
+              {
+                "semitones": 28,
+                "harmonic": 5,
+                "hits": 35,
+                "share": 0.1881720430107527
+              },
+              {
+                "semitones": 31,
+                "harmonic": 6,
+                "hits": 31,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 34,
+                "harmonic": 7,
+                "hits": 14,
+                "share": 0.07526881720430108
+              },
+              {
+                "semitones": 36,
+                "harmonic": 8,
+                "hits": 17,
+                "share": 0.0913978494623656
+              },
+              {
+                "semitones": 38,
+                "harmonic": 9,
+                "hits": 25,
+                "share": 0.13440860215053763
+              },
+              {
+                "semitones": 40,
+                "harmonic": 10,
+                "hits": 10,
+                "share": 0.053763440860215055
+              },
+              {
+                "semitones": 42,
+                "harmonic": 11,
+                "hits": 7,
+                "share": 0.03763440860215054
+              },
+              {
+                "semitones": 43,
+                "harmonic": 12,
+                "hits": 29,
+                "share": 0.15591397849462366
+              },
+              {
+                "semitones": 44,
+                "harmonic": 13,
+                "hits": 12,
+                "share": 0.06451612903225806
+              },
+              {
+                "semitones": 46,
+                "harmonic": 14,
+                "hits": 8,
+                "share": 0.043010752688172046
+              },
+              {
+                "semitones": 47,
+                "harmonic": 15,
+                "hits": 11,
+                "share": 0.05913978494623656
+              },
+              {
+                "semitones": 48,
+                "harmonic": 16,
+                "hits": 13,
+                "share": 0.06989247311827956
+              }
+            ]
+          },
+          "harmonic_fp_summary": {
+            "n_fp": 186,
+            "n_harmonic": 162,
+            "share": 0.8709677419354839,
+            "n_octave_above": 65,
+            "octave_above_share": 0.34946236559139787
+          }
+        },
+        "best": {
+          "n_est_notes": 828,
+          "onset": {
+            "precision": 0.9927536231884058,
+            "recall": 0.9362186788154897,
+            "f1": 0.9636576787807736
+          },
+          "sounding_offset": {
+            "precision": 0.022946859903381644,
+            "recall": 0.02164009111617312,
+            "f1": 0.022274325908558032
+          },
+          "key_release_offset": {
+            "precision": 0.6497584541062802,
+            "recall": 0.6127562642369021,
+            "f1": 0.630715123094959
+          },
+          "register_polyphony": [
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "1",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "2",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "3\u20134",
+              "matched": 3,
+              "total": 3,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "5\u20136",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "7\u20138",
+              "matched": 12,
+              "total": 13,
+              "recall": 0.9230769230769231
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "9+",
+              "matched": 47,
+              "total": 49,
+              "recall": 0.9591836734693877
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "2",
+              "matched": 14,
+              "total": 14,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "3\u20134",
+              "matched": 15,
+              "total": 15,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "5\u20136",
+              "matched": 11,
+              "total": 11,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "7\u20138",
+              "matched": 65,
+              "total": 67,
+              "recall": 0.9701492537313433
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "9+",
+              "matched": 74,
+              "total": 77,
+              "recall": 0.961038961038961
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "1",
+              "matched": 0,
+              "total": 1,
+              "recall": 0.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "2",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "3\u20134",
+              "matched": 18,
+              "total": 18,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "5\u20136",
+              "matched": 54,
+              "total": 55,
+              "recall": 0.9818181818181818
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "7\u20138",
+              "matched": 104,
+              "total": 107,
+              "recall": 0.9719626168224299
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "9+",
+              "matched": 156,
+              "total": 167,
+              "recall": 0.9341317365269461
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "1",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "3\u20134",
+              "matched": 12,
+              "total": 12,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "5\u20136",
+              "matched": 21,
+              "total": 22,
+              "recall": 0.9545454545454546
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "7\u20138",
+              "matched": 62,
+              "total": 72,
+              "recall": 0.8611111111111112
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "9+",
+              "matched": 75,
+              "total": 87,
+              "recall": 0.8620689655172413
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "1",
+              "matched": 9,
+              "total": 9,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "3\u20134",
+              "matched": 10,
+              "total": 10,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "7\u20138",
+              "matched": 19,
+              "total": 20,
+              "recall": 0.95
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "9+",
+              "matched": 22,
+              "total": 24,
+              "recall": 0.9166666666666666
+            },
+            {
+              "register": "A0\u2013B1",
+              "polyphony": "9+",
+              "matched": 2,
+              "total": 4,
+              "recall": 0.5
+            }
+          ],
+          "onset_recall": {
+            "matched": 822,
+            "total": 878,
+            "recall": 0.9362186788154897
+          },
+          "bass_recall": {
+            "matched": 63,
+            "total": 68,
+            "recall": 0.9264705882352942
+          },
+          "bass_dense_recall": {
+            "matched": 43,
+            "total": 48,
+            "recall": 0.8958333333333334
+          },
+          "harmonic_fp": {
+            "n_fp": 6,
+            "harmonics": [
+              {
+                "semitones": -36,
+                "harmonic": 8,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -34,
+                "harmonic": 7,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -31,
+                "harmonic": 6,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -24,
+                "harmonic": 4,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -19,
+                "harmonic": 3,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -12,
+                "harmonic": 2,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 12,
+                "harmonic": 2,
+                "hits": 1,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 19,
+                "harmonic": 3,
+                "hits": 3,
+                "share": 0.5
+              },
+              {
+                "semitones": 24,
+                "harmonic": 4,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 31,
+                "harmonic": 6,
+                "hits": 1,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 34,
+                "harmonic": 7,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 36,
+                "harmonic": 8,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 38,
+                "harmonic": 9,
+                "hits": 1,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 40,
+                "harmonic": 10,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 42,
+                "harmonic": 11,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 43,
+                "harmonic": 12,
+                "hits": 2,
+                "share": 0.3333333333333333
+              },
+              {
+                "semitones": 44,
+                "harmonic": 13,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 46,
+                "harmonic": 14,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 47,
+                "harmonic": 15,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 48,
+                "harmonic": 16,
+                "hits": 1,
+                "share": 0.16666666666666666
+              }
+            ]
+          },
+          "harmonic_fp_summary": {
+            "n_fp": 6,
+            "n_harmonic": 5,
+            "share": 0.8333333333333334,
+            "n_octave_above": 1,
+            "octave_above_share": 0.16666666666666666
+          }
+        },
+        "last": {
+          "n_est_notes": 828,
+          "onset": {
+            "precision": 0.9927536231884058,
+            "recall": 0.9362186788154897,
+            "f1": 0.9636576787807736
+          },
+          "sounding_offset": {
+            "precision": 0.022946859903381644,
+            "recall": 0.02164009111617312,
+            "f1": 0.022274325908558032
+          },
+          "key_release_offset": {
+            "precision": 0.6497584541062802,
+            "recall": 0.6127562642369021,
+            "f1": 0.630715123094959
+          },
+          "register_polyphony": [
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "1",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "2",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "3\u20134",
+              "matched": 3,
+              "total": 3,
+              "recall": 1.0
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "5\u20136",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "7\u20138",
+              "matched": 12,
+              "total": 13,
+              "recall": 0.9230769230769231
+            },
+            {
+              "register": "C6\u2013B6",
+              "polyphony": "9+",
+              "matched": 47,
+              "total": 49,
+              "recall": 0.9591836734693877
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "1",
+              "matched": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "2",
+              "matched": 14,
+              "total": 14,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "3\u20134",
+              "matched": 15,
+              "total": 15,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "5\u20136",
+              "matched": 11,
+              "total": 11,
+              "recall": 1.0
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "7\u20138",
+              "matched": 65,
+              "total": 67,
+              "recall": 0.9701492537313433
+            },
+            {
+              "register": "C5\u2013B5",
+              "polyphony": "9+",
+              "matched": 74,
+              "total": 77,
+              "recall": 0.961038961038961
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "1",
+              "matched": 0,
+              "total": 1,
+              "recall": 0.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "2",
+              "matched": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "3\u20134",
+              "matched": 18,
+              "total": 18,
+              "recall": 1.0
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "5\u20136",
+              "matched": 54,
+              "total": 55,
+              "recall": 0.9818181818181818
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "7\u20138",
+              "matched": 104,
+              "total": 107,
+              "recall": 0.9719626168224299
+            },
+            {
+              "register": "C4\u2013B4",
+              "polyphony": "9+",
+              "matched": 156,
+              "total": 167,
+              "recall": 0.9341317365269461
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "1",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "3\u20134",
+              "matched": 12,
+              "total": 12,
+              "recall": 1.0
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "5\u20136",
+              "matched": 21,
+              "total": 22,
+              "recall": 0.9545454545454546
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "7\u20138",
+              "matched": 62,
+              "total": 72,
+              "recall": 0.8611111111111112
+            },
+            {
+              "register": "C3\u2013B3",
+              "polyphony": "9+",
+              "matched": 75,
+              "total": 87,
+              "recall": 0.8620689655172413
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "1",
+              "matched": 9,
+              "total": 9,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "2",
+              "matched": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "3\u20134",
+              "matched": 10,
+              "total": 10,
+              "recall": 1.0
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "7\u20138",
+              "matched": 19,
+              "total": 20,
+              "recall": 0.95
+            },
+            {
+              "register": "C2\u2013B2",
+              "polyphony": "9+",
+              "matched": 22,
+              "total": 24,
+              "recall": 0.9166666666666666
+            },
+            {
+              "register": "A0\u2013B1",
+              "polyphony": "9+",
+              "matched": 2,
+              "total": 4,
+              "recall": 0.5
+            }
+          ],
+          "onset_recall": {
+            "matched": 822,
+            "total": 878,
+            "recall": 0.9362186788154897
+          },
+          "bass_recall": {
+            "matched": 63,
+            "total": 68,
+            "recall": 0.9264705882352942
+          },
+          "bass_dense_recall": {
+            "matched": 43,
+            "total": 48,
+            "recall": 0.8958333333333334
+          },
+          "harmonic_fp": {
+            "n_fp": 6,
+            "harmonics": [
+              {
+                "semitones": -36,
+                "harmonic": 8,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -34,
+                "harmonic": 7,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -31,
+                "harmonic": 6,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -24,
+                "harmonic": 4,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -19,
+                "harmonic": 3,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": -12,
+                "harmonic": 2,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 12,
+                "harmonic": 2,
+                "hits": 1,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 19,
+                "harmonic": 3,
+                "hits": 3,
+                "share": 0.5
+              },
+              {
+                "semitones": 24,
+                "harmonic": 4,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 28,
+                "harmonic": 5,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 31,
+                "harmonic": 6,
+                "hits": 1,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 34,
+                "harmonic": 7,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 36,
+                "harmonic": 8,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 38,
+                "harmonic": 9,
+                "hits": 1,
+                "share": 0.16666666666666666
+              },
+              {
+                "semitones": 40,
+                "harmonic": 10,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 42,
+                "harmonic": 11,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 43,
+                "harmonic": 12,
+                "hits": 2,
+                "share": 0.3333333333333333
+              },
+              {
+                "semitones": 44,
+                "harmonic": 13,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 46,
+                "harmonic": 14,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 47,
+                "harmonic": 15,
+                "hits": 0,
+                "share": 0.0
+              },
+              {
+                "semitones": 48,
+                "harmonic": 16,
+                "hits": 1,
+                "share": 0.16666666666666666
+              }
+            ]
+          },
+          "harmonic_fp_summary": {
+            "n_fp": 6,
+            "n_harmonic": 5,
+            "share": 0.8333333333333334,
+            "n_octave_above": 1,
+            "octave_above_share": 0.16666666666666666
+          }
+        }
+      },
+      "onset_offset_misses": {
+        "checkpoint": 139,
+        "finetune": 859,
+        "shared": 138,
+        "only_checkpoint": 1,
+        "only_finetune": 721
+      }
+    }
+  ],
+  "both_captures": {
+    "checkpoint": {
+      "onset_recall": {
+        "matched": 1513,
+        "total": 1756,
+        "recall": 0.8616173120728929
+      },
+      "bass_recall": {
+        "matched": 121,
+        "total": 136,
+        "recall": 0.8897058823529411
+      },
+      "bass_dense_recall": {
+        "matched": 81,
+        "total": 96,
+        "recall": 0.84375
+      }
+    },
+    "finetune": {
+      "onset_recall": {
+        "matched": 1595,
+        "total": 1756,
+        "recall": 0.9083143507972665
+      },
+      "bass_recall": {
+        "matched": 125,
+        "total": 136,
+        "recall": 0.9191176470588235
+      },
+      "bass_dense_recall": {
+        "matched": 85,
+        "total": 96,
+        "recall": 0.8854166666666666
+      }
+    }
+  }
+}

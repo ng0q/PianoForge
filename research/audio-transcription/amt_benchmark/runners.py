@@ -90,7 +90,11 @@ def load_hft(repo: Path, weights: Path, device: str):
 
 
 def _transkun_checkpoint(weights: Path, fallback_conf: Path):
-    """Return (state, conf_path). The V2 Drive file is a zip with its own conf."""
+    """Return (state, conf_path). The V2 Drive file is a zip with its own conf.
+
+    A fine-tuned file from torch.save is also a zip, but it has no model.conf.
+    Those weights use the conf passed in by the caller.
+    """
     import io
     import zipfile
 
@@ -98,14 +102,17 @@ def _transkun_checkpoint(weights: Path, fallback_conf: Path):
 
     if zipfile.is_zipfile(weights):
         with zipfile.ZipFile(weights) as bundle:
-            conf_name = next(name for name in bundle.namelist() if name.endswith("model.conf"))
-            weight_name = next(
-                name for name in bundle.namelist() if name.endswith(".pt") and not name.endswith(".conf")
-            )
-            conf_path = weights.with_name("transkun_v2.model.conf")
-            conf_path.write_bytes(bundle.read(conf_name))
-            checkpoint = torch.load(io.BytesIO(bundle.read(weight_name)), map_location="cpu", weights_only=False)
-        return checkpoint, conf_path
+            conf_names = [name for name in bundle.namelist() if name.endswith("model.conf")]
+            if conf_names:
+                weight_name = next(
+                    name for name in bundle.namelist() if name.endswith(".pt") and not name.endswith(".conf")
+                )
+                conf_path = weights.with_name("transkun_v2.model.conf")
+                conf_path.write_bytes(bundle.read(conf_names[0]))
+                checkpoint = torch.load(
+                    io.BytesIO(bundle.read(weight_name)), map_location="cpu", weights_only=False
+                )
+                return checkpoint, conf_path
     checkpoint = torch.load(weights, map_location="cpu", weights_only=False)
     return checkpoint, fallback_conf
 
@@ -128,6 +135,11 @@ def load_transkun(repo: Path, weights: Path, conf: Path, device: str):
             f"Transkun checkpoint does not match ModelTransformer "
             f"({len(missing)} missing keys, {len(unexpected)} unexpected keys)"
         )
+    # A sounding-offset run stores the 88 piano pitches and leaves the pedal tracks off.
+    # Those tracks share the transformer, so inference has to query the same set.
+    pitches = checkpoint.get("target_midi_pitch")
+    if pitches:
+        model.targetMIDIPitch = [int(pitch) for pitch in pitches]
     model = model.to(device)
     model.eval()
 

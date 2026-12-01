@@ -1,0 +1,845 @@
+{
+  "benchmark": "field_pedal",
+  "manifest": {
+    "dataset": "recorded",
+    "recorded": "2026-11-25",
+    "reference": "Each recording is scored against the instrument MIDI in its folder. Note offsets are sounding ends: partitura extends note-off with CC64 until the pedal releases, and a repeated pitch ends the previous sounding at the new onset.",
+    "recordings": [
+      {
+        "order": 0,
+        "piece": "Psycho",
+        "label": "iPad",
+        "capture": "mono, microphone on the music stand",
+        "audio_filename": "01-iPad_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/01-iPad_psycho.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/take-20261125-182021.mid",
+        "sample_rate": 48000,
+        "channels": 1,
+        "audio_duration_s": 75.746,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 7271660,
+        "audio_sha256": "e5e54c68fe9c85469aab5da3779d81596ad280bf174d11f550b8e89e6ccb3790",
+        "midi_bytes": 6723,
+        "midi_sha256": "7aa596d49eba0429262a4c4d3fbe6cedf4808a77b04138023df072588f1c8bd0",
+        "shared_reference_midi": true,
+        "n_ref_notes": 878
+      },
+      {
+        "order": 1,
+        "piece": "Psycho",
+        "label": "iPhone",
+        "capture": "stereo, several meters from the instrument",
+        "audio_filename": "02-Iphone_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/02-Iphone_psycho.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/take-20261125-182021.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 75.746,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 14543276,
+        "audio_sha256": "5070190c807904661215abdcfe4451e17ad152a5657fe3f7e2a045519f287337",
+        "midi_bytes": 6723,
+        "midi_sha256": "7aa596d49eba0429262a4c4d3fbe6cedf4808a77b04138023df072588f1c8bd0",
+        "shared_reference_midi": true,
+        "n_ref_notes": 878
+      },
+      {
+        "order": 2,
+        "piece": "chromatic-gamma",
+        "label": "iPhone",
+        "capture": "stereo, several meters from the instrument",
+        "audio_filename": "01-iPhone_chromatic_gamma.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/chromatic-gamma/01-iPhone_chromatic_gamma.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/chromatic-gamma/take-20261125-181306.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 18.044,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 3464492,
+        "audio_sha256": "d6ea97ccc825741ede816ca1044e5338d0ef975c8e9f4e1fa27b4ed3c2532b52",
+        "midi_bytes": 787,
+        "midi_sha256": "e85d876a38918228341fbd90103cc317a78b9b51bfcb8b0fc73e710bf1b470ee",
+        "shared_reference_midi": true,
+        "n_ref_notes": 88
+      },
+      {
+        "order": 3,
+        "piece": "chromatic-gamma",
+        "label": "iPad",
+        "capture": "mono, microphone on the music stand",
+        "audio_filename": "02-iPad_chromatic_gamma.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/chromatic-gamma/02-iPad_chromatic_gamma.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/chromatic-gamma/take-20261125-181306.mid",
+        "sample_rate": 48000,
+        "channels": 1,
+        "audio_duration_s": 18.044,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 1732268,
+        "audio_sha256": "b376fd6954aaa223da240cb844f3df7a4be3c8bb428967a0be75a2879db5c3a3",
+        "midi_bytes": 787,
+        "midi_sha256": "e85d876a38918228341fbd90103cc317a78b9b51bfcb8b0fc73e710bf1b470ee",
+        "shared_reference_midi": true,
+        "n_ref_notes": 88
+      },
+      {
+        "order": 4,
+        "piece": "take-20261125-172521",
+        "label": "take-20261125-172521",
+        "capture": "recorded take",
+        "audio_filename": "take-20261125-172521.wav",
+        "midi_filename": "take-20261125-172521.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172521/take-20261125-172521.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172521/take-20261125-172521.mid",
+        "sample_rate": 48000,
+        "channels": 1,
+        "audio_duration_s": 29.682,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 2849516,
+        "audio_sha256": "657dc71032d28181d9cde11c080f5551041803e0c0f0628ce7042678edab113e",
+        "midi_bytes": 884,
+        "midi_sha256": "e184ddb6df6cc98d0ca68739c5b35f4b0854d87a332f1f5f73d12a6a366fc403",
+        "shared_reference_midi": false,
+        "n_ref_notes": 89
+      },
+      {
+        "order": 5,
+        "piece": "take-20261125-172935",
+        "label": "take-20261125-172935",
+        "capture": "recorded take",
+        "audio_filename": "take-20261125-172935.wav",
+        "midi_filename": "take-20261125-172935.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172935/take-20261125-172935.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172935/take-20261125-172935.mid",
+        "sample_rate": 48000,
+        "channels": 1,
+        "audio_duration_s": 8.682666666666666,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 833580,
+        "audio_sha256": "5a76c546686528dc2f7b9d815ac65ba6f3d57d4024caf00f245c1c0e9b85287e",
+        "midi_bytes": 911,
+        "midi_sha256": "b303703a8bf522c070d4ed72c0e11e16ba845f35ca8046a1acf54e08be383d54",
+        "shared_reference_midi": false,
+        "n_ref_notes": 112
+      },
+      {
+        "order": 6,
+        "piece": "take-20261125-173243",
+        "label": "take-20261125-173243",
+        "capture": "recorded take",
+        "audio_filename": "take-20261125-173243.wav",
+        "midi_filename": "take-20261125-173243.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173243/take-20261125-173243.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173243/take-20261125-173243.mid",
+        "sample_rate": 48000,
+        "channels": 1,
+        "audio_duration_s": 26.986666666666668,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 2590764,
+        "audio_sha256": "76b0f3975c02db642d5a1c61aff98754e9f89550cc4e7e1f0ab3f4e13fdcb60f",
+        "midi_bytes": 3135,
+        "midi_sha256": "333d7808ec90d3bd30c64d0412d9181333833a7616a179b39f47682869ed59ca",
+        "shared_reference_midi": false,
+        "n_ref_notes": 403
+      },
+      {
+        "order": 7,
+        "piece": "take-20261125-173813",
+        "label": "take-20261125-173813",
+        "capture": "recorded take",
+        "audio_filename": "take-20261125-173813.wav",
+        "midi_filename": "take-20261125-173813.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173813/take-20261125-173813.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173813/take-20261125-173813.mid",
+        "sample_rate": 48000,
+        "channels": 1,
+        "audio_duration_s": 16.170666666666666,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 1552428,
+        "audio_sha256": "6d543cf58feb244117e2f45dba3e9781a2a2938c47ac91f43c505bdc92803272",
+        "midi_bytes": 1878,
+        "midi_sha256": "6187ba681d3e269b85add977386e7caa98d3d98624ea95041c85792a1935d488",
+        "shared_reference_midi": false,
+        "n_ref_notes": 242
+      },
+      {
+        "order": 8,
+        "piece": "take-20261125-174239",
+        "label": "take-20261125-174239",
+        "capture": "recorded take",
+        "audio_filename": "take-20261125-174239.wav",
+        "midi_filename": "take-20261125-174239.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174239/take-20261125-174239.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174239/take-20261125-174239.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 19.206,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 3687596,
+        "audio_sha256": "1ceeb561d2bfcdf7483d61010d6354640e0d45c631174e1eef5dda6bea6602f4",
+        "midi_bytes": 1890,
+        "midi_sha256": "f3560ce1ccd27bbfff9571ce1bf2760ae87002b5999415e54dc65c79534c8e87",
+        "shared_reference_midi": false,
+        "n_ref_notes": 255
+      },
+      {
+        "order": 9,
+        "piece": "take-20261125-174613",
+        "label": "take-20261125-174613",
+        "capture": "recorded take",
+        "audio_filename": "take-20261125-174613.wav",
+        "midi_filename": "take-20261125-174613.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174613/take-20261125-174613.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174613/take-20261125-174613.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 17.237333333333332,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 3309612,
+        "audio_sha256": "aaef31842f1bd8a3aa86bb21a21916ee4fe6b937cdff4c11336486934515cf1e",
+        "midi_bytes": 2053,
+        "midi_sha256": "9868adccd35b2e55ae84f9711af8e21308bd34de3f00516589c1f702f1006915",
+        "shared_reference_midi": false,
+        "n_ref_notes": 259
+      },
+      {
+        "order": 10,
+        "piece": "take-20261125-174859",
+        "label": "take-20261125-174859",
+        "capture": "recorded take",
+        "audio_filename": "take-20261125-174859.wav",
+        "midi_filename": "take-20261125-174859.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174859/take-20261125-174859.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174859/take-20261125-174859.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 22.9155,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 4399820,
+        "audio_sha256": "d91fe18b00a4321bd0637bf469a29b5b6fe7cc200da719f301c62260ba80537d",
+        "midi_bytes": 2332,
+        "midi_sha256": "9b96f37853dda7eea93a2bf6fef893e3b9780ce238cf11a7a2e1b738778d9327",
+        "shared_reference_midi": false,
+        "n_ref_notes": 296
+      }
+    ]
+  },
+  "configuration": {
+    "evaluation": {
+      "event": "(midi_pitch, onset_s, offset_s)",
+      "reference": "partitura sound_off; CC64 value above 64 extends note-off until pedal release, truncated at the next onset of the same pitch",
+      "pedal_extension": true,
+      "pitch_hz": "440 * 2 ** ((midi_pitch - 69) / 12)",
+      "function": "mir_eval.transcription.precision_recall_f1_overlap",
+      "pitch_tolerance_cents": 50.0,
+      "onset": {
+        "onset_tolerance_s": 0.05,
+        "offset_ratio": null,
+        "pitch_tolerance_cents": 50.0
+      },
+      "onset_offset": {
+        "onset_tolerance_s": 0.05,
+        "offset_ratio": 0.2,
+        "offset_min_tolerance_s": 0.05,
+        "offset_tolerance": "max(50 ms, 20% of the reference note duration)",
+        "pitch_tolerance_cents": 50.0
+      },
+      "drop_nonpositive_duration": true,
+      "sustain_pedal_threshold": 64,
+      "sustain": "partitura.performance.adjust_note_offsets_with_sustain"
+    },
+    "timing": {
+      "warmup": "one untimed full transcription of the first recording, 01-iPad_psycho.wav",
+      "latency": "perf_counter from the model's audio read through the note list",
+      "includes": [
+        "preprocessing",
+        "inference",
+        "decoding"
+      ],
+      "excludes": [
+        "model load",
+        "metric computation"
+      ],
+      "accelerator_sync": "before the timer starts and before it stops",
+      "rtf": "latency_s / audio_duration_s",
+      "vram_poll": "AMT_VRAM_POLL=0"
+    },
+    "inference": {
+      "hft_transformer": {
+        "mode": "combination",
+        "scored_output": "2nd",
+        "n_stride": 0,
+        "ablation": false,
+        "thred_onset": 0.5,
+        "thred_offset": 0.5,
+        "thred_mpe": 0.5,
+        "mode_velocity": "ignore_zero",
+        "mode_offset": "shorter",
+        "config": "corpus/config.json plus min_value=log(log_offset) and max_value=0 from corpus/make_dataset.py",
+        "preprocessing": "AMT.wav2feature",
+        "decoding": "AMT.transcript + AMT.mpe2note"
+      },
+      "transkun_v2": {
+        "segmentHopSizeInSecond": 8,
+        "segmentSizeInSecond": 16,
+        "discardSecondHalf": false,
+        "mergeIncompleteEvent": true,
+        "fs": 44100,
+        "audio_normalization": "int16 / 2**15",
+        "resample": "soxr to model.fs when the file rate differs",
+        "wav_reader": "pydub.AudioSegment.from_file; upstream readAudio calls from_mp3",
+        "note_filter": "pitch > 0, matching Data.writeMidi",
+        "decoding": "ModelTransformer.transcribe",
+        "config": "model.conf inside the Google Drive archive. scoringExpansionFactor=2 and contextDropoutProb=0.1. The repository file pretrained/2.0.conf belongs to Transkun V2 No Pedal Ext and is not used."
+      }
+    },
+    "device_request": "mps",
+    "models_not_run": [
+      "hrt",
+      "sft_crnn",
+      "onsets_frames"
+    ]
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "numpy": "2.5.5",
+    "mir_eval": "0.8.2",
+    "pretty_midi": "0.2.11.post0",
+    "torch": "2.15.0",
+    "torchaudio": "2.11.1",
+    "librosa": "1.0.1",
+    "soundfile": "0.14.0"
+  },
+  "recordings": {
+    "hft_transformer": [
+      {
+        "audio_filename": "01-iPad_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 7.867344291007612,
+        "rtf": 0.10386481518506076,
+        "onset": {
+          "precision": 0.8998302207130731,
+          "recall": 0.6036446469248291,
+          "f1": 0.7225630538513974
+        },
+        "onset_offset": {
+          "precision": 0.534804753820034,
+          "recall": 0.35876993166287013,
+          "f1": 0.4294478527607362
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 589,
+        "error": null
+      },
+      {
+        "audio_filename": "02-Iphone_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 7.860508041980211,
+        "rtf": 0.10377456290735103,
+        "onset": {
+          "precision": 0.9640102827763496,
+          "recall": 0.8542141230068337,
+          "f1": 0.9057971014492754
+        },
+        "onset_offset": {
+          "precision": 0.7506426735218509,
+          "recall": 0.6651480637813212,
+          "f1": 0.7053140096618357
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 778,
+        "error": null
+      },
+      {
+        "audio_filename": "01-iPhone_chromatic_gamma.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_duration_s": 18.044,
+        "latency_s": 1.931602374999784,
+        "rtf": 0.10704956633782886,
+        "onset": {
+          "precision": 0.9069767441860465,
+          "recall": 0.8863636363636364,
+          "f1": 0.896551724137931
+        },
+        "onset_offset": {
+          "precision": 0.6511627906976745,
+          "recall": 0.6363636363636364,
+          "f1": 0.6436781609195402
+        },
+        "n_ref_notes": 88,
+        "n_est_notes": 86,
+        "error": null
+      },
+      {
+        "audio_filename": "02-iPad_chromatic_gamma.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_duration_s": 18.044,
+        "latency_s": 1.8952385829761624,
+        "rtf": 0.10503428192064744,
+        "onset": {
+          "precision": 0.9761904761904762,
+          "recall": 0.9318181818181818,
+          "f1": 0.9534883720930233
+        },
+        "onset_offset": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6363636363636364,
+          "f1": 0.6511627906976744
+        },
+        "n_ref_notes": 88,
+        "n_est_notes": 84,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172521.wav",
+        "midi_filename": "take-20261125-172521.mid",
+        "audio_duration_s": 29.682,
+        "latency_s": 3.3039417089894414,
+        "rtf": 0.11131128997336573,
+        "onset": {
+          "precision": 0.7319587628865979,
+          "recall": 0.797752808988764,
+          "f1": 0.7634408602150536
+        },
+        "onset_offset": {
+          "precision": 0.5567010309278351,
+          "recall": 0.6067415730337079,
+          "f1": 0.5806451612903226
+        },
+        "n_ref_notes": 89,
+        "n_est_notes": 97,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172935.wav",
+        "midi_filename": "take-20261125-172935.mid",
+        "audio_duration_s": 8.682666666666666,
+        "latency_s": 1.133035209029913,
+        "rtf": 0.13049391995891196,
+        "onset": {
+          "precision": 0.74,
+          "recall": 0.6607142857142857,
+          "f1": 0.6981132075471698
+        },
+        "onset_offset": {
+          "precision": 0.45,
+          "recall": 0.4017857142857143,
+          "f1": 0.42452830188679247
+        },
+        "n_ref_notes": 112,
+        "n_est_notes": 100,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173243.wav",
+        "midi_filename": "take-20261125-173243.mid",
+        "audio_duration_s": 26.986666666666668,
+        "latency_s": 2.9781899160007015,
+        "rtf": 0.11035782791504575,
+        "onset": {
+          "precision": 0.7119741100323624,
+          "recall": 0.5459057071960298,
+          "f1": 0.6179775280898876
+        },
+        "onset_offset": {
+          "precision": 0.44336569579288027,
+          "recall": 0.3399503722084367,
+          "f1": 0.38483146067415736
+        },
+        "n_ref_notes": 403,
+        "n_est_notes": 309,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173813.wav",
+        "midi_filename": "take-20261125-173813.mid",
+        "audio_duration_s": 16.170666666666666,
+        "latency_s": 1.6752982079633512,
+        "rtf": 0.10360106002411885,
+        "onset": {
+          "precision": 0.8289473684210527,
+          "recall": 0.5206611570247934,
+          "f1": 0.6395939086294417
+        },
+        "onset_offset": {
+          "precision": 0.4407894736842105,
+          "recall": 0.2768595041322314,
+          "f1": 0.34010152284263967
+        },
+        "n_ref_notes": 242,
+        "n_est_notes": 152,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174239.wav",
+        "midi_filename": "take-20261125-174239.mid",
+        "audio_duration_s": 19.206,
+        "latency_s": 2.1035286670085043,
+        "rtf": 0.10952455831555266,
+        "onset": {
+          "precision": 0.6739130434782609,
+          "recall": 0.12156862745098039,
+          "f1": 0.2059800664451827
+        },
+        "onset_offset": {
+          "precision": 0.15217391304347827,
+          "recall": 0.027450980392156862,
+          "f1": 0.046511627906976744
+        },
+        "n_ref_notes": 255,
+        "n_est_notes": 46,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174613.wav",
+        "midi_filename": "take-20261125-174613.mid",
+        "audio_duration_s": 17.237333333333332,
+        "latency_s": 1.8941775830462575,
+        "rtf": 0.10988808688773927,
+        "onset": {
+          "precision": 0.891566265060241,
+          "recall": 0.2857142857142857,
+          "f1": 0.4327485380116959
+        },
+        "onset_offset": {
+          "precision": 0.25301204819277107,
+          "recall": 0.08108108108108109,
+          "f1": 0.12280701754385964
+        },
+        "n_ref_notes": 259,
+        "n_est_notes": 83,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174859.wav",
+        "midi_filename": "take-20261125-174859.mid",
+        "audio_duration_s": 22.9155,
+        "latency_s": 2.5198363750241697,
+        "rtf": 0.10996209443495318,
+        "onset": {
+          "precision": 0.8365384615384616,
+          "recall": 0.5878378378378378,
+          "f1": 0.6904761904761905
+        },
+        "onset_offset": {
+          "precision": 0.6394230769230769,
+          "recall": 0.44932432432432434,
+          "f1": 0.5277777777777778
+        },
+        "n_ref_notes": 296,
+        "n_est_notes": 208,
+        "error": null
+      }
+    ],
+    "transkun_v2": [
+      {
+        "audio_filename": "01-iPad_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 6.496942541969474,
+        "rtf": 0.0857727476298349,
+        "onset": {
+          "precision": 0.8351648351648352,
+          "recall": 0.7790432801822323,
+          "f1": 0.8061284619917501
+        },
+        "onset_offset": {
+          "precision": 0.652014652014652,
+          "recall": 0.6082004555808656,
+          "f1": 0.629345904537419
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 819,
+        "error": null
+      },
+      {
+        "audio_filename": "02-Iphone_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 6.6579001669888385,
+        "rtf": 0.08789771297479522,
+        "onset": {
+          "precision": 0.8167487684729065,
+          "recall": 0.9441913439635535,
+          "f1": 0.8758584257791866
+        },
+        "onset_offset": {
+          "precision": 0.7280788177339902,
+          "recall": 0.8416856492027335,
+          "f1": 0.780771262546223
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 1015,
+        "error": null
+      },
+      {
+        "audio_filename": "01-iPhone_chromatic_gamma.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_duration_s": 18.044,
+        "latency_s": 2.8167563330498524,
+        "rtf": 0.15610487325703018,
+        "onset": {
+          "precision": 0.845360824742268,
+          "recall": 0.9318181818181818,
+          "f1": 0.8864864864864865
+        },
+        "onset_offset": {
+          "precision": 0.5567010309278351,
+          "recall": 0.6136363636363636,
+          "f1": 0.5837837837837838
+        },
+        "n_ref_notes": 88,
+        "n_est_notes": 97,
+        "error": null
+      },
+      {
+        "audio_filename": "02-iPad_chromatic_gamma.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_duration_s": 18.044,
+        "latency_s": 2.8250064169988036,
+        "rtf": 0.15656209360445597,
+        "onset": {
+          "precision": 0.845360824742268,
+          "recall": 0.9318181818181818,
+          "f1": 0.8864864864864865
+        },
+        "onset_offset": {
+          "precision": 0.5773195876288659,
+          "recall": 0.6363636363636364,
+          "f1": 0.6054054054054053
+        },
+        "n_ref_notes": 88,
+        "n_est_notes": 97,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172521.wav",
+        "midi_filename": "take-20261125-172521.mid",
+        "audio_duration_s": 29.682,
+        "latency_s": 3.263298041012604,
+        "rtf": 0.10994198642317242,
+        "onset": {
+          "precision": 0.7652173913043478,
+          "recall": 0.9887640449438202,
+          "f1": 0.8627450980392156
+        },
+        "onset_offset": {
+          "precision": 0.7304347826086957,
+          "recall": 0.9438202247191011,
+          "f1": 0.823529411764706
+        },
+        "n_ref_notes": 89,
+        "n_est_notes": 115,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172935.wav",
+        "midi_filename": "take-20261125-172935.mid",
+        "audio_duration_s": 8.682666666666666,
+        "latency_s": 2.2025305409915745,
+        "rtf": 0.25366982582058983,
+        "onset": {
+          "precision": 0.6953125,
+          "recall": 0.7946428571428571,
+          "f1": 0.7416666666666666
+        },
+        "onset_offset": {
+          "precision": 0.5546875,
+          "recall": 0.6339285714285714,
+          "f1": 0.5916666666666667
+        },
+        "n_ref_notes": 112,
+        "n_est_notes": 128,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173243.wav",
+        "midi_filename": "take-20261125-173243.mid",
+        "audio_duration_s": 26.986666666666668,
+        "latency_s": 3.4005346670164727,
+        "rtf": 0.1260079545584167,
+        "onset": {
+          "precision": 0.6247240618101545,
+          "recall": 0.7022332506203474,
+          "f1": 0.661214953271028
+        },
+        "onset_offset": {
+          "precision": 0.4856512141280353,
+          "recall": 0.5459057071960298,
+          "f1": 0.514018691588785
+        },
+        "n_ref_notes": 403,
+        "n_est_notes": 453,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173813.wav",
+        "midi_filename": "take-20261125-173813.mid",
+        "audio_duration_s": 16.170666666666666,
+        "latency_s": 2.863176791986916,
+        "rtf": 0.17705991045433603,
+        "onset": {
+          "precision": 0.6205533596837944,
+          "recall": 0.6487603305785123,
+          "f1": 0.6343434343434343
+        },
+        "onset_offset": {
+          "precision": 0.44664031620553357,
+          "recall": 0.4669421487603306,
+          "f1": 0.45656565656565656
+        },
+        "n_ref_notes": 242,
+        "n_est_notes": 253,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174239.wav",
+        "midi_filename": "take-20261125-174239.mid",
+        "audio_duration_s": 19.206,
+        "latency_s": 2.9948461249587126,
+        "rtf": 0.1559328399957676,
+        "onset": {
+          "precision": 0.484375,
+          "recall": 0.24313725490196078,
+          "f1": 0.3237597911227154
+        },
+        "onset_offset": {
+          "precision": 0.140625,
+          "recall": 0.07058823529411765,
+          "f1": 0.09399477806788512
+        },
+        "n_ref_notes": 255,
+        "n_est_notes": 128,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174613.wav",
+        "midi_filename": "take-20261125-174613.mid",
+        "audio_duration_s": 17.237333333333332,
+        "latency_s": 3.000522957998328,
+        "rtf": 0.17407118026753915,
+        "onset": {
+          "precision": 0.6898395721925134,
+          "recall": 0.4980694980694981,
+          "f1": 0.57847533632287
+        },
+        "onset_offset": {
+          "precision": 0.45989304812834225,
+          "recall": 0.33204633204633205,
+          "f1": 0.3856502242152466
+        },
+        "n_ref_notes": 259,
+        "n_est_notes": 187,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174859.wav",
+        "midi_filename": "take-20261125-174859.mid",
+        "audio_duration_s": 22.9155,
+        "latency_s": 3.189318042015657,
+        "rtf": 0.13917732722461462,
+        "onset": {
+          "precision": 0.7333333333333333,
+          "recall": 0.7804054054054054,
+          "f1": 0.7561374795417349
+        },
+        "onset_offset": {
+          "precision": 0.6095238095238096,
+          "recall": 0.6486486486486487,
+          "f1": 0.6284779050736498
+        },
+        "n_ref_notes": 296,
+        "n_est_notes": 315,
+        "error": null
+      }
+    ]
+  },
+  "models": {
+    "hft_transformer": {
+      "model_id": "hft_transformer",
+      "name": "hFT-Transformer",
+      "status": "complete",
+      "n_success": 11,
+      "n_expected": 11,
+      "partial": false,
+      "device": "mps",
+      "device_fallback": null,
+      "dtype": "torch.float32",
+      "n_parameters": 5516574,
+      "error": null,
+      "macro_onset": {
+        "precision": 0.8329005213893566,
+        "recall": 0.6178359361854961,
+        "f1": 0.6842482319042045
+      },
+      "macro_onset_offset": {
+        "precision": 0.5035220112064072,
+        "recall": 0.4072580743299197,
+        "f1": 0.44152778945111937
+      },
+      "macro_over_n": 11,
+      "median_latency_s": 2.1035286670085043,
+      "overall_rtf": 0.10705294936136811,
+      "latency_sum_s": 35.16270095802611,
+      "audio_duration_sum_s": 328.46083333333337,
+      "peak_ram_bytes": 1055096832,
+      "peak_ram_source": "max of psutil.Process.memory_info().rss sampled every 100 ms by the parent and resource.getrusage(RUSAGE_SELF).ru_maxrss of the worker (bytes on macOS)",
+      "peak_ram_reason": null,
+      "peak_vram_bytes": 22071552,
+      "peak_vram_source": "torch.mps.current_allocated_memory read on the inference thread after each recording. A side thread was not used because sampling from one stalls this model in the Metal allocator.",
+      "peak_vram_reason": null,
+      "weight_bytes": 22136000,
+      "weight_sha256": "f3a90cf0b82895f9923f3e766bff7e0a4759bc477370f015496ded2ad63e127f",
+      "weight_filename": "model_016_003.pkl",
+      "ru_maxrss_bytes": 991657984,
+      "torch": "2.15.0"
+    },
+    "transkun_v2": {
+      "model_id": "transkun_v2",
+      "name": "Transkun V2",
+      "status": "complete",
+      "n_success": 11,
+      "n_expected": 11,
+      "partial": false,
+      "device": "mps",
+      "device_fallback": null,
+      "dtype": "torch.float32",
+      "n_parameters": 12859535,
+      "error": null,
+      "macro_onset": {
+        "precision": 0.7232718610405837,
+        "recall": 0.7493530572222319,
+        "f1": 0.7284820563683249
+      },
+      "macro_onset_offset": {
+        "precision": 0.5401427053545236,
+        "recall": 0.5765241793524299,
+        "f1": 0.5539281536559479
+      },
+      "macro_over_n": 11,
+      "median_latency_s": 3.000522957998328,
+      "overall_rtf": 0.12089974997015036,
+      "latency_sum_s": 39.71083262498723,
+      "audio_duration_sum_s": 328.46083333333337,
+      "peak_ram_bytes": 812007424,
+      "peak_ram_source": "max of psutil.Process.memory_info().rss sampled every 100 ms by the parent and resource.getrusage(RUSAGE_SELF).ru_maxrss of the worker (bytes on macOS)",
+      "peak_ram_reason": null,
+      "peak_vram_bytes": 53356032,
+      "peak_vram_source": "torch.mps.current_allocated_memory read on the inference thread after each recording. A side thread was not used because sampling from one stalls this model in the Metal allocator.",
+      "peak_vram_reason": null,
+      "weight_bytes": 47830063,
+      "weight_sha256": "a7341e89ca3ceafce39c15ae1c4ea520b9d6d78498736d8d6b0602433ddfa941",
+      "weight_filename": "transkun_v2.pt",
+      "ru_maxrss_bytes": 812007424,
+      "torch": "2.15.0"
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "benchmark": "psycho_pedal",
+  "manifest": {
+    "dataset": "psycho",
+    "recorded": "2026-11-25",
+    "reference": "One MIDI file recorded from the instrument and aligned to both audio files. Note offsets are sounding ends: partitura extends note-off with CC64 until the pedal releases, and a repeated pitch ends the previous sounding at the new onset.",
+    "midi": {
+      "filename": "take-20261125-182021.mid",
+      "path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/take-20261125-182021.mid",
+      "bytes": 6723,
+      "sha256": "7aa596d49eba0429262a4c4d3fbe6cedf4808a77b04138023df072588f1c8bd0"
+    },
+    "n_ref_notes": 878,
+    "recordings": [
+      {
+        "order": 0,
+        "label": "iPad",
+        "capture": "mono, microphone on the music stand",
+        "audio_filename": "01-iPad_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/01-iPad_psycho.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/take-20261125-182021.mid",
+        "sample_rate": 48000,
+        "channels": 1,
+        "audio_duration_s": 75.746,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 7271660,
+        "audio_sha256": "e5e54c68fe9c85469aab5da3779d81596ad280bf174d11f550b8e89e6ccb3790",
+        "midi_bytes": 6723,
+        "midi_sha256": "7aa596d49eba0429262a4c4d3fbe6cedf4808a77b04138023df072588f1c8bd0",
+        "shared_reference_midi": true
+      },
+      {
+        "order": 1,
+        "label": "iPhone",
+        "capture": "stereo, several meters from the instrument",
+        "audio_filename": "02-Iphone_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/02-Iphone_psycho.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/take-20261125-182021.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 75.746,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 14543276,
+        "audio_sha256": "5070190c807904661215abdcfe4451e17ad152a5657fe3f7e2a045519f287337",
+        "midi_bytes": 6723,
+        "midi_sha256": "7aa596d49eba0429262a4c4d3fbe6cedf4808a77b04138023df072588f1c8bd0",
+        "shared_reference_midi": true
+      }
+    ]
+  },
+  "configuration": {
+    "evaluation": {
+      "event": "(midi_pitch, onset_s, offset_s)",
+      "reference": "partitura sound_off; CC64 value above 64 extends note-off until pedal release, truncated at the next onset of the same pitch",
+      "pedal_extension": true,
+      "pitch_hz": "440 * 2 ** ((midi_pitch - 69) / 12)",
+      "function": "mir_eval.transcription.precision_recall_f1_overlap",
+      "pitch_tolerance_cents": 50.0,
+      "onset": {
+        "onset_tolerance_s": 0.05,
+        "offset_ratio": null,
+        "pitch_tolerance_cents": 50.0
+      },
+      "onset_offset": {
+        "onset_tolerance_s": 0.05,
+        "offset_ratio": 0.2,
+        "offset_min_tolerance_s": 0.05,
+        "offset_tolerance": "max(50 ms, 20% of the reference note duration)",
+        "pitch_tolerance_cents": 50.0
+      },
+      "drop_nonpositive_duration": true,
+      "sustain_pedal_threshold": 64,
+      "sustain": "partitura.performance.adjust_note_offsets_with_sustain"
+    },
+    "timing": {
+      "warmup": "one untimed full transcription of the first recording, 01-iPad_psycho.wav",
+      "latency": "perf_counter from the model's audio read through the note list",
+      "includes": [
+        "preprocessing",
+        "inference",
+        "decoding"
+      ],
+      "excludes": [
+        "model load",
+        "metric computation"
+      ],
+      "accelerator_sync": "before the timer starts and before it stops",
+      "rtf": "latency_s / audio_duration_s",
+      "vram_poll": "AMT_VRAM_POLL=0"
+    },
+    "inference": {
+      "hft_transformer": {
+        "mode": "combination",
+        "scored_output": "2nd",
+        "n_stride": 0,
+        "ablation": false,
+        "thred_onset": 0.5,
+        "thred_offset": 0.5,
+        "thred_mpe": 0.5,
+        "mode_velocity": "ignore_zero",
+        "mode_offset": "shorter",
+        "config": "corpus/config.json plus min_value=log(log_offset) and max_value=0 from corpus/make_dataset.py",
+        "preprocessing": "AMT.wav2feature",
+        "decoding": "AMT.transcript + AMT.mpe2note"
+      },
+      "transkun_v2": {
+        "segmentHopSizeInSecond": 8,
+        "segmentSizeInSecond": 16,
+        "discardSecondHalf": false,
+        "mergeIncompleteEvent": true,
+        "fs": 44100,
+        "audio_normalization": "int16 / 2**15",
+        "resample": "soxr to model.fs when the file rate differs",
+        "wav_reader": "pydub.AudioSegment.from_file; upstream readAudio calls from_mp3",
+        "note_filter": "pitch > 0, matching Data.writeMidi",
+        "decoding": "ModelTransformer.transcribe",
+        "config": "model.conf inside the Google Drive archive. scoringExpansionFactor=2 and contextDropoutProb=0.1. The repository file pretrained/2.0.conf belongs to Transkun V2 No Pedal Ext and is not used."
+      }
+    },
+    "device_request": "mps",
+    "models_not_run": [
+      "hrt",
+      "sft_crnn",
+      "onsets_frames"
+    ]
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "numpy": "2.5.5",
+    "mir_eval": "0.8.2",
+    "pretty_midi": "0.2.11.post0",
+    "torch": "2.15.0",
+    "torchaudio": "2.11.1",
+    "librosa": "1.0.1",
+    "soundfile": "0.14.0"
+  },
+  "recordings": {
+    "hft_transformer": [
+      {
+        "audio_filename": "01-iPad_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 7.920599292032421,
+        "rtf": 0.10456788862821036,
+        "onset": {
+          "precision": 0.8998302207130731,
+          "recall": 0.6036446469248291,
+          "f1": 0.7225630538513974
+        },
+        "onset_offset": {
+          "precision": 0.534804753820034,
+          "recall": 0.35876993166287013,
+          "f1": 0.4294478527607362
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 589,
+        "error": null
+      },
+      {
+        "audio_filename": "02-Iphone_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 8.291789999988396,
+        "rtf": 0.10946835476445484,
+        "onset": {
+          "precision": 0.9640102827763496,
+          "recall": 0.8542141230068337,
+          "f1": 0.9057971014492754
+        },
+        "onset_offset": {
+          "precision": 0.7506426735218509,
+          "recall": 0.6651480637813212,
+          "f1": 0.7053140096618357
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 778,
+        "error": null
+      }
+    ],
+    "transkun_v2": [
+      {
+        "audio_filename": "01-iPad_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 7.260298707988113,
+        "rtf": 0.09585058891542937,
+        "onset": {
+          "precision": 0.8351648351648352,
+          "recall": 0.7790432801822323,
+          "f1": 0.8061284619917501
+        },
+        "onset_offset": {
+          "precision": 0.652014652014652,
+          "recall": 0.6082004555808656,
+          "f1": 0.629345904537419
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 819,
+        "error": null
+      },
+      {
+        "audio_filename": "02-Iphone_psycho.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 75.746,
+        "latency_s": 7.196414541976992,
+        "rtf": 0.09500718905258354,
+        "onset": {
+          "precision": 0.8167487684729065,
+          "recall": 0.9441913439635535,
+          "f1": 0.8758584257791866
+        },
+        "onset_offset": {
+          "precision": 0.7280788177339902,
+          "recall": 0.8416856492027335,
+          "f1": 0.780771262546223
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 1015,
+        "error": null
+      }
+    ]
+  },
+  "models": {
+    "hft_transformer": {
+      "model_id": "hft_transformer",
+      "name": "hFT-Transformer",
+      "status": "complete",
+      "n_success": 2,
+      "n_expected": 2,
+      "partial": false,
+      "device": "mps",
+      "device_fallback": null,
+      "dtype": "torch.float32",
+      "n_parameters": 5516574,
+      "error": null,
+      "macro_onset": {
+        "precision": 0.9319202517447114,
+        "recall": 0.7289293849658314,
+        "f1": 0.8141800776503364
+      },
+      "macro_onset_offset": {
+        "precision": 0.6427237136709425,
+        "recall": 0.5119589977220956,
+        "f1": 0.567380931211286
+      },
+      "macro_over_n": 2,
+      "median_latency_s": 8.106194646010408,
+      "overall_rtf": 0.1070181216963326,
+      "latency_sum_s": 16.212389292020816,
+      "audio_duration_sum_s": 151.492,
+      "peak_ram_bytes": 920403968,
+      "peak_ram_source": "max of psutil.Process.memory_info().rss sampled every 100 ms by the parent and resource.getrusage(RUSAGE_SELF).ru_maxrss of the worker (bytes on macOS)",
+      "peak_ram_reason": null,
+      "peak_vram_bytes": 22071552,
+      "peak_vram_source": "torch.mps.current_allocated_memory read on the inference thread after each recording. A side thread was not used because sampling from one stalls this model in the Metal allocator.",
+      "peak_vram_reason": null,
+      "weight_bytes": 22136000,
+      "weight_sha256": "f3a90cf0b82895f9923f3e766bff7e0a4759bc477370f015496ded2ad63e127f",
+      "weight_filename": "model_016_003.pkl",
+      "ru_maxrss_bytes": 920403968,
+      "torch": "2.15.0"
+    },
+    "transkun_v2": {
+      "model_id": "transkun_v2",
+      "name": "Transkun V2",
+      "status": "complete",
+      "n_success": 2,
+      "n_expected": 2,
+      "partial": false,
+      "device": "mps",
+      "device_fallback": null,
+      "dtype": "torch.float32",
+      "n_parameters": 12859535,
+      "error": null,
+      "macro_onset": {
+        "precision": 0.8259568018188708,
+        "recall": 0.8616173120728929,
+        "f1": 0.8409934438854684
+      },
+      "macro_onset_offset": {
+        "precision": 0.6900467348743211,
+        "recall": 0.7249430523917995,
+        "f1": 0.705058583541821
+      },
+      "macro_over_n": 2,
+      "median_latency_s": 7.228356624982553,
+      "overall_rtf": 0.09542888898400646,
+      "latency_sum_s": 14.456713249965105,
+      "audio_duration_sum_s": 151.492,
+      "peak_ram_bytes": 711180288,
+      "peak_ram_source": "max of psutil.Process.memory_info().rss sampled every 100 ms by the parent and resource.getrusage(RUSAGE_SELF).ru_maxrss of the worker (bytes on macOS)",
+      "peak_ram_reason": null,
+      "peak_vram_bytes": 53356032,
+      "peak_vram_source": "torch.mps.current_allocated_memory read on the inference thread after each recording. A side thread was not used because sampling from one stalls this model in the Metal allocator.",
+      "peak_vram_reason": null,
+      "weight_bytes": 47830063,
+      "weight_sha256": "a7341e89ca3ceafce39c15ae1c4ea520b9d6d78498736d8d6b0602433ddfa941",
+      "weight_filename": "transkun_v2.pt",
+      "ru_maxrss_bytes": 711180288,
+      "torch": "2.15.0"
+    }
+  }
+}

@@ -1,11 +1,18 @@
 """Note events and mir_eval transcription scores.
 
-Reference notes are MIDI note-on/note-off times. Sustain-pedal control
-changes are not applied, so note offsets are not extended by the pedal.
+`reference_notes` reads MIDI note-on/note-off times. Sustain-pedal control
+changes are not applied, so those offsets are key-release times.
+
+`reference_notes_sustained` reads the end of the sounding. partitura extends
+a note held by CC64 until the pedal releases, and a repeated pitch ends the
+previous sounding at the new onset.
+
 Pitches are passed to mir_eval in hertz. mir_eval then compares them in cents.
 """
 
 from __future__ import annotations
+
+import copy
 
 import numpy as np
 import pretty_midi
@@ -39,6 +46,17 @@ EVALUATION = {
     "drop_nonpositive_duration": True,
 }
 
+# partitura treats a CC64 value as down only when it is above this threshold.
+SUSTAIN_PEDAL_THRESHOLD = 64
+SUSTAINED_EVALUATION = copy.deepcopy(EVALUATION)
+SUSTAINED_EVALUATION["reference"] = (
+    "partitura sound_off; CC64 value above 64 extends note-off until pedal release, "
+    "truncated at the next onset of the same pitch"
+)
+SUSTAINED_EVALUATION["pedal_extension"] = True
+SUSTAINED_EVALUATION["sustain_pedal_threshold"] = SUSTAIN_PEDAL_THRESHOLD
+SUSTAINED_EVALUATION["sustain"] = "partitura.performance.adjust_note_offsets_with_sustain"
+
 
 def midi_to_hz(midi_pitch: float) -> float:
     return 440.0 * (2.0 ** ((float(midi_pitch) - 69.0) / 12.0))
@@ -57,6 +75,28 @@ def reference_notes(midi_path: str) -> list[tuple[int, float, float]]:
             if end <= start:
                 continue
             notes.append((int(note.pitch), start, end))
+    notes.sort(key=lambda item: (item[1], item[0], item[2]))
+    return notes
+
+
+def reference_notes_sustained(midi_path: str) -> list[tuple[int, float, float]]:
+    """Read sounding offsets from partitura.
+
+    A note released while CC64 is down lasts until the pedal release.
+    The next onset of the same pitch ends that sounding earlier.
+    """
+    from partitura.io.importmidi import load_performance_midi
+
+    performance = load_performance_midi(midi_path, merge_tracks=True)
+    notes: list[tuple[int, float, float]] = []
+    for part in performance:
+        part.sustain_pedal_threshold = SUSTAIN_PEDAL_THRESHOLD
+        for note in part.notes:
+            start = float(note["note_on"])
+            end = float(note["sound_off"])
+            if end <= start:
+                continue
+            notes.append((int(note["midi_pitch"]), start, end))
     notes.sort(key=lambda item: (item[1], item[0], item[2]))
     return notes
 
@@ -174,4 +214,53 @@ def self_check() -> dict:
         "onset": scores["onset"],
         "onset_offset": scores["onset_offset"],
         "evaluation": EVALUATION,
+    }
+
+
+def sustain_self_check() -> dict:
+    """Check that CC64 changes the scored offset from key release to sounding end.
+
+    C4 is released at 0.2 s and played again at 0.5 s, so the first sounding
+    ends at the repetition. E4 is held by the pedal until it releases at 1.0 s.
+    """
+    import tempfile
+    from pathlib import Path
+
+    midi = pretty_midi.PrettyMIDI()
+    instrument = pretty_midi.Instrument(program=0)
+    instrument.notes.extend(
+        [
+            pretty_midi.Note(velocity=80, pitch=60, start=0.0, end=0.2),
+            pretty_midi.Note(velocity=80, pitch=64, start=0.1, end=0.15),
+            pretty_midi.Note(velocity=80, pitch=60, start=0.5, end=0.6),
+        ]
+    )
+    instrument.control_changes.extend(
+        [
+            pretty_midi.ControlChange(number=64, value=127, time=0.0),
+            pretty_midi.ControlChange(number=64, value=0, time=1.0),
+        ]
+    )
+    midi.instruments.append(instrument)
+    with tempfile.TemporaryDirectory() as directory:
+        path = str(Path(directory) / "sustain.mid")
+        midi.write(path)
+        released = reference_notes(path)
+        sounding = reference_notes_sustained(path)
+
+    def _close(actual, expected) -> None:
+        assert len(actual) == len(expected), actual
+        for got, want in zip(actual, expected):
+            assert got[0] == want[0], (got, want)
+            assert abs(got[1] - want[1]) < 1e-3, (got, want)
+            assert abs(got[2] - want[2]) < 1e-3, (got, want)
+
+    _close(released, [(60, 0.0, 0.2), (64, 0.1, 0.15), (60, 0.5, 0.6)])
+    _close(sounding, [(60, 0.0, 0.5), (64, 0.1, 1.0), (60, 0.5, 1.0)])
+    return {
+        "passed": True,
+        "case": "cc64_sounding_end",
+        "key_release": released,
+        "sounding": sounding,
+        "evaluation": SUSTAINED_EVALUATION,
     }

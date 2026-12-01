@@ -1,0 +1,725 @@
+{
+  "benchmark": "clear_pedal",
+  "manifest": {
+    "dataset": "clear",
+    "soundfont": "Salamander Grand Piano V3, Yamaha C5, CC BY 3.0",
+    "reference": "Each dry render is scored against the instrument MIDI it was synthesized from. Note offsets are sounding ends: partitura extends note-off with CC64 until the pedal releases, and a repeated pitch ends the previous sounding at the new onset.",
+    "recordings": [
+      {
+        "order": 0,
+        "piece": "Psycho",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-182021.clear.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/take-20261125-182021.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/Psycho/take-20261125-182021.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 81.79866666666666,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 15705388,
+        "audio_sha256": "0484ca55f8787a9aa6f6fba6ae0ee4f01a4e5229d31ed0725fa311356b9eee03",
+        "midi_bytes": 6723,
+        "midi_sha256": "7aa596d49eba0429262a4c4d3fbe6cedf4808a77b04138023df072588f1c8bd0",
+        "shared_reference_midi": false,
+        "n_ref_notes": 878
+      },
+      {
+        "order": 1,
+        "piece": "chromatic-gamma",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-181306.clear.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/chromatic-gamma/take-20261125-181306.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/Tests/chromatic-gamma/take-20261125-181306.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 23.077333333333332,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 4430892,
+        "audio_sha256": "6c02ab4c1fca4b3ac13b6a58374dd6f548fb224fea21403342a834883d3ff5c9",
+        "midi_bytes": 787,
+        "midi_sha256": "e85d876a38918228341fbd90103cc317a78b9b51bfcb8b0fc73e710bf1b470ee",
+        "shared_reference_midi": false,
+        "n_ref_notes": 88
+      },
+      {
+        "order": 2,
+        "piece": "take-20261125-172521",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-172521.clear.wav",
+        "midi_filename": "take-20261125-172521.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172521/take-20261125-172521.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172521/take-20261125-172521.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 33.392,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 6411308,
+        "audio_sha256": "9e71cbba901ec190aa7a10291fb61318b33519e01c6b37e20aa0b19bdc720e17",
+        "midi_bytes": 884,
+        "midi_sha256": "e184ddb6df6cc98d0ca68739c5b35f4b0854d87a332f1f5f73d12a6a366fc403",
+        "shared_reference_midi": false,
+        "n_ref_notes": 89
+      },
+      {
+        "order": 3,
+        "piece": "take-20261125-172935",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-172935.clear.wav",
+        "midi_filename": "take-20261125-172935.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172935/take-20261125-172935.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-172935/take-20261125-172935.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 14.642666666666667,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 2811436,
+        "audio_sha256": "8f44af4de94fe51df65666edc30718cb5518ce548a7aa197795eb9926c16b739",
+        "midi_bytes": 911,
+        "midi_sha256": "b303703a8bf522c070d4ed72c0e11e16ba845f35ca8046a1acf54e08be383d54",
+        "shared_reference_midi": false,
+        "n_ref_notes": 112
+      },
+      {
+        "order": 4,
+        "piece": "take-20261125-173243",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-173243.clear.wav",
+        "midi_filename": "take-20261125-173243.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173243/take-20261125-173243.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173243/take-20261125-173243.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 32.54533333333333,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 6248748,
+        "audio_sha256": "793155ee3f801b199a0c1f0cefea2f6e529ff2f5157c36af579c12f213693f32",
+        "midi_bytes": 3135,
+        "midi_sha256": "333d7808ec90d3bd30c64d0412d9181333833a7616a179b39f47682869ed59ca",
+        "shared_reference_midi": false,
+        "n_ref_notes": 403
+      },
+      {
+        "order": 5,
+        "piece": "take-20261125-173813",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-173813.clear.wav",
+        "midi_filename": "take-20261125-173813.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173813/take-20261125-173813.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-173813/take-20261125-173813.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 22.021333333333335,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 4228140,
+        "audio_sha256": "a5098a919b1f34f831c9dd077c2e44ebf67af2e8f2ca572e5b3382194c8b5265",
+        "midi_bytes": 1878,
+        "midi_sha256": "6187ba681d3e269b85add977386e7caa98d3d98624ea95041c85792a1935d488",
+        "shared_reference_midi": false,
+        "n_ref_notes": 242
+      },
+      {
+        "order": 6,
+        "piece": "take-20261125-174239",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-174239.clear.wav",
+        "midi_filename": "take-20261125-174239.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174239/take-20261125-174239.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174239/take-20261125-174239.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 24.564,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 4716332,
+        "audio_sha256": "11261db44701207891273823415945183f4a988f34cad0784ae6e15561dfb637",
+        "midi_bytes": 1890,
+        "midi_sha256": "f3560ce1ccd27bbfff9571ce1bf2760ae87002b5999415e54dc65c79534c8e87",
+        "shared_reference_midi": false,
+        "n_ref_notes": 255
+      },
+      {
+        "order": 7,
+        "piece": "take-20261125-174613",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-174613.clear.wav",
+        "midi_filename": "take-20261125-174613.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174613/take-20261125-174613.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174613/take-20261125-174613.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 22.521333333333335,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 4324140,
+        "audio_sha256": "4fb0e8531b129104bdc7abb20ac5d25500572820a1bc31c7ddc3f2ebe2f37831",
+        "midi_bytes": 2053,
+        "midi_sha256": "9868adccd35b2e55ae84f9711af8e21308bd34de3f00516589c1f702f1006915",
+        "shared_reference_midi": false,
+        "n_ref_notes": 259
+      },
+      {
+        "order": 8,
+        "piece": "take-20261125-174859",
+        "label": "clear",
+        "capture": "dry Salamander piano, chorus and reverb off",
+        "audio_filename": "take-20261125-174859.clear.wav",
+        "midi_filename": "take-20261125-174859.mid",
+        "audio_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174859/take-20261125-174859.clear.wav",
+        "midi_path": "/Users/ilya/Documents/Samsung_project/data/dataset/take/take-20261125-174859/take-20261125-174859.mid",
+        "sample_rate": 48000,
+        "channels": 2,
+        "audio_duration_s": 27.737333333333332,
+        "audio_duration_source": "soundfile.info",
+        "audio_bytes": 5325612,
+        "audio_sha256": "748a1af5bae65c41baf3d8ce9d55ae25da65922c4b74931cbeb4c7616c69b478",
+        "midi_bytes": 2332,
+        "midi_sha256": "9b96f37853dda7eea93a2bf6fef893e3b9780ce238cf11a7a2e1b738778d9327",
+        "shared_reference_midi": false,
+        "n_ref_notes": 296
+      }
+    ]
+  },
+  "configuration": {
+    "evaluation": {
+      "event": "(midi_pitch, onset_s, offset_s)",
+      "reference": "partitura sound_off; CC64 value above 64 extends note-off until pedal release, truncated at the next onset of the same pitch",
+      "pedal_extension": true,
+      "pitch_hz": "440 * 2 ** ((midi_pitch - 69) / 12)",
+      "function": "mir_eval.transcription.precision_recall_f1_overlap",
+      "pitch_tolerance_cents": 50.0,
+      "onset": {
+        "onset_tolerance_s": 0.05,
+        "offset_ratio": null,
+        "pitch_tolerance_cents": 50.0
+      },
+      "onset_offset": {
+        "onset_tolerance_s": 0.05,
+        "offset_ratio": 0.2,
+        "offset_min_tolerance_s": 0.05,
+        "offset_tolerance": "max(50 ms, 20% of the reference note duration)",
+        "pitch_tolerance_cents": 50.0
+      },
+      "drop_nonpositive_duration": true,
+      "sustain_pedal_threshold": 64,
+      "sustain": "partitura.performance.adjust_note_offsets_with_sustain"
+    },
+    "timing": {
+      "warmup": "one untimed full transcription of the first recording, take-20261125-182021.clear.wav",
+      "latency": "perf_counter from the model's audio read through the note list",
+      "includes": [
+        "preprocessing",
+        "inference",
+        "decoding"
+      ],
+      "excludes": [
+        "model load",
+        "metric computation"
+      ],
+      "accelerator_sync": "before the timer starts and before it stops",
+      "rtf": "latency_s / audio_duration_s",
+      "vram_poll": "AMT_VRAM_POLL=0"
+    },
+    "inference": {
+      "hft_transformer": {
+        "mode": "combination",
+        "scored_output": "2nd",
+        "n_stride": 0,
+        "ablation": false,
+        "thred_onset": 0.5,
+        "thred_offset": 0.5,
+        "thred_mpe": 0.5,
+        "mode_velocity": "ignore_zero",
+        "mode_offset": "shorter",
+        "config": "corpus/config.json plus min_value=log(log_offset) and max_value=0 from corpus/make_dataset.py",
+        "preprocessing": "AMT.wav2feature",
+        "decoding": "AMT.transcript + AMT.mpe2note"
+      },
+      "transkun_v2": {
+        "segmentHopSizeInSecond": 8,
+        "segmentSizeInSecond": 16,
+        "discardSecondHalf": false,
+        "mergeIncompleteEvent": true,
+        "fs": 44100,
+        "audio_normalization": "int16 / 2**15",
+        "resample": "soxr to model.fs when the file rate differs",
+        "wav_reader": "pydub.AudioSegment.from_file; upstream readAudio calls from_mp3",
+        "note_filter": "pitch > 0, matching Data.writeMidi",
+        "decoding": "ModelTransformer.transcribe",
+        "config": "model.conf inside the Google Drive archive. scoringExpansionFactor=2 and contextDropoutProb=0.1. The repository file pretrained/2.0.conf belongs to Transkun V2 No Pedal Ext and is not used."
+      }
+    },
+    "device_request": "mps",
+    "models_not_run": [
+      "hrt",
+      "sft_crnn",
+      "onsets_frames"
+    ]
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "numpy": "2.5.5",
+    "mir_eval": "0.8.2",
+    "pretty_midi": "0.2.11.post0",
+    "torch": "2.15.0",
+    "torchaudio": "2.11.1",
+    "librosa": "1.0.1",
+    "soundfile": "0.14.0"
+  },
+  "recordings": {
+    "hft_transformer": [
+      {
+        "audio_filename": "take-20261125-182021.clear.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 81.79866666666666,
+        "latency_s": 11.773094166012015,
+        "rtf": 0.14392770256253584,
+        "onset": {
+          "precision": 0.9589552238805971,
+          "recall": 0.878132118451025,
+          "f1": 0.9167657550535077
+        },
+        "onset_offset": {
+          "precision": 0.7786069651741293,
+          "recall": 0.7129840546697038,
+          "f1": 0.7443519619500595
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 804,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-181306.clear.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_duration_s": 23.077333333333332,
+        "latency_s": 3.8194160829880275,
+        "rtf": 0.16550508795013988,
+        "onset": {
+          "precision": 0.898876404494382,
+          "recall": 0.9090909090909091,
+          "f1": 0.9039548022598869
+        },
+        "onset_offset": {
+          "precision": 0.8202247191011236,
+          "recall": 0.8295454545454546,
+          "f1": 0.824858757062147
+        },
+        "n_ref_notes": 88,
+        "n_est_notes": 89,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172521.clear.wav",
+        "midi_filename": "take-20261125-172521.mid",
+        "audio_duration_s": 33.392,
+        "latency_s": 5.186657459009439,
+        "rtf": 0.15532634939534734,
+        "onset": {
+          "precision": 0.8673469387755102,
+          "recall": 0.9550561797752809,
+          "f1": 0.9090909090909092
+        },
+        "onset_offset": {
+          "precision": 0.7142857142857143,
+          "recall": 0.7865168539325843,
+          "f1": 0.7486631016042781
+        },
+        "n_ref_notes": 89,
+        "n_est_notes": 98,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172935.clear.wav",
+        "midi_filename": "take-20261125-172935.mid",
+        "audio_duration_s": 14.642666666666667,
+        "latency_s": 2.4677252079709433,
+        "rtf": 0.16852976743564083,
+        "onset": {
+          "precision": 0.9696969696969697,
+          "recall": 0.8571428571428571,
+          "f1": 0.9099526066350709
+        },
+        "onset_offset": {
+          "precision": 0.797979797979798,
+          "recall": 0.7053571428571429,
+          "f1": 0.7488151658767774
+        },
+        "n_ref_notes": 112,
+        "n_est_notes": 99,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173243.clear.wav",
+        "midi_filename": "take-20261125-173243.mid",
+        "audio_duration_s": 32.54533333333333,
+        "latency_s": 5.124923833005596,
+        "rtf": 0.15747031319407584,
+        "onset": {
+          "precision": 0.9794117647058823,
+          "recall": 0.826302729528536,
+          "f1": 0.8963660834454912
+        },
+        "onset_offset": {
+          "precision": 0.7823529411764706,
+          "recall": 0.6600496277915633,
+          "f1": 0.7160161507402423
+        },
+        "n_ref_notes": 403,
+        "n_est_notes": 340,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173813.clear.wav",
+        "midi_filename": "take-20261125-173813.mid",
+        "audio_duration_s": 22.021333333333335,
+        "latency_s": 4.020287041028496,
+        "rtf": 0.1825632889786493,
+        "onset": {
+          "precision": 0.9651741293532339,
+          "recall": 0.8016528925619835,
+          "f1": 0.8758465011286681
+        },
+        "onset_offset": {
+          "precision": 0.7960199004975125,
+          "recall": 0.6611570247933884,
+          "f1": 0.7223476297968398
+        },
+        "n_ref_notes": 242,
+        "n_est_notes": 201,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174239.clear.wav",
+        "midi_filename": "take-20261125-174239.mid",
+        "audio_duration_s": 24.564,
+        "latency_s": 3.8989580419729464,
+        "rtf": 0.15872651204905336,
+        "onset": {
+          "precision": 0.9198113207547169,
+          "recall": 0.7647058823529411,
+          "f1": 0.8351177730192719
+        },
+        "onset_offset": {
+          "precision": 0.7028301886792453,
+          "recall": 0.5843137254901961,
+          "f1": 0.6381156316916489
+        },
+        "n_ref_notes": 255,
+        "n_est_notes": 212,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174613.clear.wav",
+        "midi_filename": "take-20261125-174613.mid",
+        "audio_duration_s": 22.521333333333335,
+        "latency_s": 3.651409166981466,
+        "rtf": 0.16213112753751108,
+        "onset": {
+          "precision": 1.0,
+          "recall": 0.8416988416988417,
+          "f1": 0.9140461215932913
+        },
+        "onset_offset": {
+          "precision": 0.8211009174311926,
+          "recall": 0.6911196911196911,
+          "f1": 0.750524109014675
+        },
+        "n_ref_notes": 259,
+        "n_est_notes": 218,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174859.clear.wav",
+        "midi_filename": "take-20261125-174859.mid",
+        "audio_duration_s": 27.737333333333332,
+        "latency_s": 4.556755124998745,
+        "rtf": 0.1642823796447175,
+        "onset": {
+          "precision": 1.0,
+          "recall": 0.831081081081081,
+          "f1": 0.9077490774907748
+        },
+        "onset_offset": {
+          "precision": 0.8455284552845529,
+          "recall": 0.7027027027027027,
+          "f1": 0.7675276752767528
+        },
+        "n_ref_notes": 296,
+        "n_est_notes": 246,
+        "error": null
+      }
+    ],
+    "transkun_v2": [
+      {
+        "audio_filename": "take-20261125-182021.clear.wav",
+        "midi_filename": "take-20261125-182021.mid",
+        "audio_duration_s": 81.79866666666666,
+        "latency_s": 10.121543833985925,
+        "rtf": 0.12373727160164703,
+        "onset": {
+          "precision": 0.9729093050647821,
+          "recall": 0.9407744874715261,
+          "f1": 0.956572090330052
+        },
+        "onset_offset": {
+          "precision": 0.9045936395759717,
+          "recall": 0.8747152619589977,
+          "f1": 0.8894035900405328
+        },
+        "n_ref_notes": 878,
+        "n_est_notes": 849,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-181306.clear.wav",
+        "midi_filename": "take-20261125-181306.mid",
+        "audio_duration_s": 23.077333333333332,
+        "latency_s": 3.7151407919591293,
+        "rtf": 0.16098657233472077,
+        "onset": {
+          "precision": 0.9550561797752809,
+          "recall": 0.9659090909090909,
+          "f1": 0.96045197740113
+        },
+        "onset_offset": {
+          "precision": 0.7752808988764045,
+          "recall": 0.7840909090909091,
+          "f1": 0.7796610169491526
+        },
+        "n_ref_notes": 88,
+        "n_est_notes": 89,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172521.clear.wav",
+        "midi_filename": "take-20261125-172521.mid",
+        "audio_duration_s": 33.392,
+        "latency_s": 5.31054708402371,
+        "rtf": 0.15903650826616286,
+        "onset": {
+          "precision": 0.898989898989899,
+          "recall": 1.0,
+          "f1": 0.9468085106382979
+        },
+        "onset_offset": {
+          "precision": 0.8585858585858586,
+          "recall": 0.9550561797752809,
+          "f1": 0.9042553191489363
+        },
+        "n_ref_notes": 89,
+        "n_est_notes": 99,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-172935.clear.wav",
+        "midi_filename": "take-20261125-172935.mid",
+        "audio_duration_s": 14.642666666666667,
+        "latency_s": 3.0189205830101855,
+        "rtf": 0.20617286808028037,
+        "onset": {
+          "precision": 0.9900990099009901,
+          "recall": 0.8928571428571429,
+          "f1": 0.9389671361502347
+        },
+        "onset_offset": {
+          "precision": 0.900990099009901,
+          "recall": 0.8125,
+          "f1": 0.8544600938967137
+        },
+        "n_ref_notes": 112,
+        "n_est_notes": 101,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173243.clear.wav",
+        "midi_filename": "take-20261125-173243.mid",
+        "audio_duration_s": 32.54533333333333,
+        "latency_s": 5.2680720839998685,
+        "rtf": 0.16186873952230332,
+        "onset": {
+          "precision": 0.983739837398374,
+          "recall": 0.9007444168734491,
+          "f1": 0.9404145077720206
+        },
+        "onset_offset": {
+          "precision": 0.9539295392953929,
+          "recall": 0.8734491315136477,
+          "f1": 0.9119170984455958
+        },
+        "n_ref_notes": 403,
+        "n_est_notes": 369,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-173813.clear.wav",
+        "midi_filename": "take-20261125-173813.mid",
+        "audio_duration_s": 22.021333333333335,
+        "latency_s": 3.6993931669858284,
+        "rtf": 0.16799133417530704,
+        "onset": {
+          "precision": 0.9321266968325792,
+          "recall": 0.8512396694214877,
+          "f1": 0.8898488120950325
+        },
+        "onset_offset": {
+          "precision": 0.8552036199095022,
+          "recall": 0.78099173553719,
+          "f1": 0.8164146868250539
+        },
+        "n_ref_notes": 242,
+        "n_est_notes": 221,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174239.clear.wav",
+        "midi_filename": "take-20261125-174239.mid",
+        "audio_duration_s": 24.564,
+        "latency_s": 4.5815964579815045,
+        "rtf": 0.18651670973707477,
+        "onset": {
+          "precision": 0.9008620689655172,
+          "recall": 0.8196078431372549,
+          "f1": 0.8583162217659138
+        },
+        "onset_offset": {
+          "precision": 0.7370689655172413,
+          "recall": 0.6705882352941176,
+          "f1": 0.7022587268993838
+        },
+        "n_ref_notes": 255,
+        "n_est_notes": 232,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174613.clear.wav",
+        "midi_filename": "take-20261125-174613.mid",
+        "audio_duration_s": 22.521333333333335,
+        "latency_s": 3.7240559170022607,
+        "rtf": 0.16535681355465606,
+        "onset": {
+          "precision": 0.9957081545064378,
+          "recall": 0.8957528957528957,
+          "f1": 0.9430894308943089
+        },
+        "onset_offset": {
+          "precision": 0.9227467811158798,
+          "recall": 0.8301158301158301,
+          "f1": 0.8739837398373983
+        },
+        "n_ref_notes": 259,
+        "n_est_notes": 233,
+        "error": null
+      },
+      {
+        "audio_filename": "take-20261125-174859.clear.wav",
+        "midi_filename": "take-20261125-174859.mid",
+        "audio_duration_s": 27.737333333333332,
+        "latency_s": 4.498285125009716,
+        "rtf": 0.1621743904127908,
+        "onset": {
+          "precision": 0.9885931558935361,
+          "recall": 0.8783783783783784,
+          "f1": 0.9302325581395349
+        },
+        "onset_offset": {
+          "precision": 0.8897338403041825,
+          "recall": 0.7905405405405406,
+          "f1": 0.8372093023255813
+        },
+        "n_ref_notes": 296,
+        "n_est_notes": 263,
+        "error": null
+      }
+    ]
+  },
+  "models": {
+    "hft_transformer": {
+      "model_id": "hft_transformer",
+      "name": "hFT-Transformer",
+      "status": "complete",
+      "n_success": 9,
+      "n_expected": 9,
+      "partial": false,
+      "device": "mps",
+      "device_fallback": null,
+      "dtype": "torch.float32",
+      "n_parameters": 5516574,
+      "error": null,
+      "macro_onset": {
+        "precision": 0.9510303057401435,
+        "recall": 0.8516514990759395,
+        "f1": 0.8965432921907637
+      },
+      "macro_onset_offset": {
+        "precision": 0.7843255110677487,
+        "recall": 0.703749586433603,
+        "f1": 0.74013557589038
+      },
+      "macro_over_n": 9,
+      "median_latency_s": 4.020287041028496,
+      "overall_rtf": 0.157630981664781,
+      "latency_sum_s": 44.499226123967674,
+      "audio_duration_sum_s": 282.29999999999995,
+      "peak_ram_bytes": 943849472,
+      "peak_ram_source": "max of psutil.Process.memory_info().rss sampled every 100 ms by the parent and resource.getrusage(RUSAGE_SELF).ru_maxrss of the worker (bytes on macOS)",
+      "peak_ram_reason": null,
+      "peak_vram_bytes": 22071552,
+      "peak_vram_source": "torch.mps.current_allocated_memory read on the inference thread after each recording. A side thread was not used because sampling from one stalls this model in the Metal allocator.",
+      "peak_vram_reason": null,
+      "weight_bytes": 22136000,
+      "weight_sha256": "f3a90cf0b82895f9923f3e766bff7e0a4759bc477370f015496ded2ad63e127f",
+      "weight_filename": "model_016_003.pkl",
+      "ru_maxrss_bytes": 943849472,
+      "torch": "2.15.0"
+    },
+    "transkun_v2": {
+      "model_id": "transkun_v2",
+      "name": "Transkun V2",
+      "status": "complete",
+      "n_success": 9,
+      "n_expected": 9,
+      "partial": false,
+      "device": "mps",
+      "device_fallback": null,
+      "dtype": "torch.float32",
+      "n_parameters": 12859535,
+      "error": null,
+      "macro_onset": {
+        "precision": 0.9575649230363774,
+        "recall": 0.905029324977914,
+        "f1": 0.9294112494651695
+      },
+      "macro_onset_offset": {
+        "precision": 0.8664592491322594,
+        "recall": 0.8191164248696127,
+        "f1": 0.841062619374261
+      },
+      "macro_over_n": 9,
+      "median_latency_s": 4.498285125009716,
+      "overall_rtf": 0.15564135686843122,
+      "latency_sum_s": 43.93755504395813,
+      "audio_duration_sum_s": 282.29999999999995,
+      "peak_ram_bytes": 883802112,
+      "peak_ram_source": "max of psutil.Process.memory_info().rss sampled every 100 ms by the parent and resource.getrusage(RUSAGE_SELF).ru_maxrss of the worker (bytes on macOS)",
+      "peak_ram_reason": null,
+      "peak_vram_bytes": 53356032,
+      "peak_vram_source": "torch.mps.current_allocated_memory read on the inference thread after each recording. A side thread was not used because sampling from one stalls this model in the Metal allocator.",
+      "peak_vram_reason": null,
+      "weight_bytes": 47830063,
+      "weight_sha256": "a7341e89ca3ceafce39c15ae1c4ea520b9d6d78498736d8d6b0602433ddfa941",
+      "weight_filename": "transkun_v2.pt",
+      "ru_maxrss_bytes": 883802112,
+      "torch": "2.15.0"
+    }
+  }
+}
